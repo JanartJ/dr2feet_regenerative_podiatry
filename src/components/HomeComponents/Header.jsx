@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 
-import Dr2FeetLogo from "../assets/Dr2FeetLogo";
+import Dr2FeetLogo from "../../assets/Dr2FeetLogo";
 
 export default function Header({ onOpenBooking }) {
   /* =========================================================
@@ -223,10 +223,10 @@ export default function Header({ onOpenBooking }) {
           title: "Non-Surgical",
           path: "/services/non-surgical"
         },
-        {
-          title: "Imaging Services",
-          path: "/services/imaging"
-        }
+        // {
+        //   title: "Imaging Services",
+        //   path: "/services/imaging"
+        // }
       ]
     },
 
@@ -680,8 +680,12 @@ export default function Header({ onOpenBooking }) {
         },
   
         {
-          title: "Second Opinion",
-          path: "/services/non-surgical/second-opinion",
+          title: "Dance Injury",
+          path: "/services/non-surgical/dance-injuries",
+        },
+        {
+          title: "Runner Injury",
+          path: "/services/non-surgical/runner-injuries",
         },
   
         {
@@ -716,26 +720,26 @@ export default function Header({ onOpenBooking }) {
        IMAGING SERVICES
     ======================================================= */
   
-    "Imaging Services": {
-      eyebrow: "IMAGING SERVICES",
+    // "Imaging Services": {
+    //   eyebrow: "IMAGING SERVICES",
   
-      title: "Imaging Services",
+    //   title: "Imaging Services",
   
-      description:
-        "Advanced diagnostic imaging to support accurate evaluation and treatment planning.",
+    //   description:
+    //     "Advanced diagnostic imaging to support accurate evaluation and treatment planning.",
   
-      items: [
-        {
-          title: "O-Scan MRI",
-          path: "/services/imaging/o-scan-mri",
-        },
+    //   items: [
+    //     {
+    //       title: "O-Scan MRI",
+    //       path: "/services/imaging/o-scan-mri",
+    //     },
   
-        {
-          title: "X-Ray",
-          path: "/services/imaging/x-ray",
-        },
-      ],
-    },
+    //     {
+    //       title: "X-Ray",
+    //       path: "/services/imaging/x-ray",
+    //     },
+    //   ],
+    // },
   };
 
   // for All service

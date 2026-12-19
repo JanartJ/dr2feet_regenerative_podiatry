@@ -17,7 +17,7 @@ import "./BunionSurgeryPage.css";
 | Replace these with your actual image imports later.
 */
 
-import heroImage from "../../../../assets/footcare1.jpg";
+import heroImage from "../../../../../assets/footcare1.jpg";
 // import doctorImage from "../assets/doctor.jpg";
 
 // const IMAGES = {

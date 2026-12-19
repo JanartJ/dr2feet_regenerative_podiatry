@@ -8,7 +8,7 @@ import {
   ArrowRight,
   CheckCircle2,
 } from "lucide-react";
-import Dr2FeetLogo from "../assets/Dr2FeetLogo";
+import Dr2FeetLogo from "../../assets/Dr2FeetLogo";
 import { useNavigate } from "react-router-dom";
 
 export default function Footer({ onOpenBooking }) {
