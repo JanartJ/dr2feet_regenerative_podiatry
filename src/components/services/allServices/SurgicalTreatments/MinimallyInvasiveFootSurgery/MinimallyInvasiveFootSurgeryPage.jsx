@@ -77,7 +77,7 @@ const proceduresOffered = [
   },
   {
     title: "Minimally Invasive Tendon Repair",
-    text: "Chronic tendon pain can persist even after rest, physical therapy, and orthotics when damaged or thickened scar tissue keeps the area inflamed. At Dr. 2 Feet Regenerative Podiatry, ultrasound imaging locates the damaged tissue precisely, and a special tool enters through a small cut to break up and remove the problem tissue while protecting healthy tendon. This helps with chronic Achilles tendinitis, posterior tibial tendonitis, and plantar fasciitis.",
+    text: "Chronic tendon pain can persist even after rest, physical therapy, and orthotics when damaged or thickened scar tissue keeps the area inflamed. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, ultrasound imaging locates the damaged tissue precisely, and a special tool enters through a small cut to break up and remove the problem tissue while protecting healthy tendon. This helps with chronic Achilles tendinitis, posterior tibial tendonitis, and plantar fasciitis.",
     link: "/minimally-invasive-tendon-repair",
     linkLabel: "Minimally Invasive Tendon Repair page"
   },
@@ -338,7 +338,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">
@@ -346,7 +346,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
             </h1>
 
             <p>
-              Smaller incisions, focused care. At Dr. 2 Feet Regenerative Podiatry, we use
+              Smaller incisions, focused care. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, we use
               specialized tools and advanced imaging to treat certain bone, toe,
               tendon, and nerve issues while protecting nearby tissue.
             </p>
@@ -376,7 +376,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
             }}
           >
             <span className="eyebrow">
-              MINIMALLY INVASIVE FOOT SURGERY AT Dr. 2 Feet Regenerative Podiatry
+              MINIMALLY INVASIVE FOOT SURGERY AT Florida Foot Institute, Regenerative Foot and Ankle Medicine
             </span>
 
             <h2 className="capitalize-text">
@@ -426,11 +426,11 @@ export default function MinimallyInvasiveFootSurgeryPage() {
             <span className="eyebrow">PROCEDURES WE OFFER</span>
 
             <h2 className="capitalize-text">
-              What Minimally Invasive Procedures Does Dr. 2 Feet Regenerative Podiatry Offer?
+              What Minimally Invasive Procedures Does Florida Foot Institute, Regenerative Foot and Ankle Medicine Offer?
             </h2>
 
             <p>
-              At Dr. 2 Feet Regenerative Podiatry, we provide four types of minimally invasive
+              At Florida Foot Institute, Regenerative Foot and Ankle Medicine, we provide four types of minimally invasive
               treatments. Each one targets a different cause of foot or ankle
               pain, so we make sure to diagnose the problem carefully before
               recommending a procedure.
@@ -666,8 +666,8 @@ export default function MinimallyInvasiveFootSurgeryPage() {
           </h2>
 
           <p>
-            To be a good candidate for minimally invasive foot surgery Manhattan
-            patients usually have a condition that fits one of Dr. 2 Feet Regenerative Podiatry’s
+            To be a good candidate for minimally invasive foot surgery Florida
+            patients usually have a condition that fits one of Florida Foot Institute, Regenerative Foot and Ankle Medicine’s
             minimally invasive treatments and haven’t found enough relief with
             other treatments. Surgery could be the right choice if your symptoms
             make it hard to walk, wear shoes, exercise, or work.
@@ -701,7 +701,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
         >
           <img
             src={IMAGES.consultation}
-            alt="Patient consultation at Dr. 2 Feet Regenerative Podiatry"
+            alt="Patient consultation at Florida Foot Institute, Regenerative Foot and Ankle Medicine"
           />
         </motion.div>
       </section>
@@ -744,7 +744,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
           <h2 className="capitalize-text">What Is Recovery Like?</h2>
 
           <p>
-            How our Manhattan minimally invasive foot surgery patients recover
+            How our Florida minimally invasive foot surgery patients recover
             depends on which tissue was treated. Having smaller incisions does
             not mean everyone heals at the same speed. We also factor in your
             daily routine—such as a desk job vs. standing all day, or a short
@@ -833,7 +833,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
       </section>
 
       {/* =====================================================
-          WHY CHOOSE Dr. 2 Feet Regenerative Podiatry? (RESULTS BANNER)
+          WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine? (RESULTS BANNER)
       ===================================================== */}
 
       <section className="results-section" id="mifs-why-gotham">
@@ -854,14 +854,14 @@ export default function MinimallyInvasiveFootSurgeryPage() {
             viewport={viewport}
             variants={fadeUp}
           >
-            <span className="eyebrow">WHY CHOOSE Dr. 2 Feet Regenerative Podiatry?</span>
+            <span className="eyebrow">WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine?</span>
 
             <h2 className="capitalize-text">
               Focused Evaluation, Real-Life Care
             </h2>
 
             <p>
-              At Dr. 2 Feet Regenerative Podiatry, we provide several minimally invasive
+              At Florida Foot Institute, Regenerative Foot and Ankle Medicine, we provide several minimally invasive
               procedures, all focused on foot and ankle care. Before
               recommending any treatment, we find out if your pain is caused by
               bone alignment, a bent toe, damaged tendon tissue, or an irritated
@@ -872,7 +872,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
             <p>
               We always consider non-surgical options first, and only recommend
               surgery if it will truly help. With offices in Midtown and
-              Downtown Manhattan and an outpatient surgery center Downtown, we
+              Florida and an outpatient surgery center Downtown, we
               handle your evaluation, procedure, and follow-up care right here
               in New York City.
             </p>
@@ -886,7 +886,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -907,7 +907,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -916,7 +916,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
 
           <p>
             You don’t always need a big operation for ongoing foot pain. Book a
-            consultation at Dr. 2 Feet Regenerative Podiatry to see if minimally invasive bunion
+            consultation at Florida Foot Institute, Regenerative Foot and Ankle Medicine to see if minimally invasive bunion
             surgery, hammertoe correction, tendon repair, or cryosurgery could
             be right for you.
           </p>
@@ -1002,7 +1002,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="mifs-locations">
+      {/* <section className="locations-section" id="mifs-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -1013,7 +1013,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1025,9 +1025,9 @@ export default function MinimallyInvasiveFootSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1044,9 +1044,9 @@ export default function MinimallyInvasiveFootSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1056,7 +1056,7 @@ export default function MinimallyInvasiveFootSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

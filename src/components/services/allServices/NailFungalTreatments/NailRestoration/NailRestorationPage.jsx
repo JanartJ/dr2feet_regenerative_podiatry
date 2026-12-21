@@ -200,7 +200,7 @@ export default function NailRestorationPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Nail Restoration</h1>
@@ -311,7 +311,7 @@ export default function NailRestorationPage() {
             of your toes and feet. It is also unaffected by acetone, nail polish
             or detergents. Not only does KeryFlex look natural and feel natural,
             you can treat it like your natural nail! When it comes to nail
-            restoration, New York City based podiatry experts at Dr. 2 Feet Regenerative Podiatry
+            restoration, New York City based podiatry experts at Florida Foot Institute, Regenerative Foot and Ankle Medicine
             trust KeryFlex to get you back on your feet.
           </p>
 
@@ -466,7 +466,7 @@ export default function NailRestorationPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -487,7 +487,7 @@ export default function NailRestorationPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -495,7 +495,7 @@ export default function NailRestorationPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices to find out if
+            Visit our Midtown or Florida offices to find out if
             KeryFlex is the right cosmetic solution for your damaged nails.
           </p>
 
@@ -510,7 +510,7 @@ export default function NailRestorationPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="nail-locations">
+      {/* <section className="locations-section" id="nail-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -521,7 +521,7 @@ export default function NailRestorationPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -533,9 +533,9 @@ export default function NailRestorationPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -552,9 +552,9 @@ export default function NailRestorationPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -564,7 +564,7 @@ export default function NailRestorationPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

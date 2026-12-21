@@ -226,13 +226,13 @@ export default function KinesiologyTapingPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Kinesiology Taping</h1>
 
             <p>
-              Elastic therapeutic sports tape at Dr. 2 Feet Regenerative Podiatry designed to
+              Elastic therapeutic sports tape at Florida Foot Institute, Regenerative Foot and Ankle Medicine designed to
               support muscles, tendons, and ligaments, relieve pain, and
               accelerate recovery without restricting range of motion.
             </p>
@@ -530,7 +530,7 @@ export default function KinesiologyTapingPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -551,7 +551,7 @@ export default function KinesiologyTapingPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -559,7 +559,7 @@ export default function KinesiologyTapingPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices to see how
+            Visit our Midtown or Florida offices to see how
             kinesiology taping can support your recovery and keep you moving
             comfortably.
           </p>
@@ -575,7 +575,7 @@ export default function KinesiologyTapingPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="kt-locations">
+      {/* <section className="locations-section" id="kt-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -586,7 +586,7 @@ export default function KinesiologyTapingPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -598,9 +598,9 @@ export default function KinesiologyTapingPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -617,9 +617,9 @@ export default function KinesiologyTapingPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -629,7 +629,7 @@ export default function KinesiologyTapingPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

@@ -219,7 +219,7 @@ export default function StressFracturePage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Stress Fracture</h1>
@@ -227,8 +227,8 @@ export default function StressFracturePage() {
             <p>
               There are many different causes of foot and ankle stress
               fractures, and many different fracture types. Dr. Miguel Cunha and
-              the physicians at Dr. 2 Feet Regenerative Podiatry identify, diagnose, and treat
-              foot and ankle fractures in Midtown and Downtown Manhattan.
+              the physicians at Florida Foot Institute, Regenerative Foot and Ankle Medicine identify, diagnose, and treat
+              foot and ankle fractures in Midtown and Florida.
             </p>
 
             <a href="#consultation" className="gold-button">
@@ -331,7 +331,7 @@ export default function StressFracturePage() {
           </h2>
 
           <p>
-            At Dr. 2 Feet Regenerative Podiatry, we are proud to offer our patients digital x-ray
+            At Florida Foot Institute, Regenerative Foot and Ankle Medicine, we are proud to offer our patients digital x-ray
             examination with the most advanced, state-of-the-art equipment.
           </p>
 
@@ -363,7 +363,7 @@ export default function StressFracturePage() {
             </h2>
 
             <p>
-              At Dr. 2 Feet Regenerative Podiatry in NYC, stress fracture treatment depends on
+              At Florida Foot Institute, Regenerative Foot and Ankle Medicine in NYC, stress fracture treatment depends on
               the exact location and severity of the fracture.
             </p>
           </motion.div>
@@ -403,7 +403,7 @@ export default function StressFracturePage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -424,14 +424,14 @@ export default function StressFracturePage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">Get Your Foot Taken Care of Today</h2>
 
           <p>
             Schedule an evaluation with Dr. Miguel Cunha and the team at Gotham
-            Footcare in Midtown or Downtown Manhattan for an accurate digital
+            Footcare in Midtown or Florida for an accurate digital
             x-ray diagnosis and fracture treatment plan.
           </p>
 
@@ -446,7 +446,7 @@ export default function StressFracturePage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="fracture-locations">
+      {/* <section className="locations-section" id="fracture-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -457,7 +457,7 @@ export default function StressFracturePage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -469,9 +469,9 @@ export default function StressFracturePage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -488,9 +488,9 @@ export default function StressFracturePage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -500,7 +500,7 @@ export default function StressFracturePage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

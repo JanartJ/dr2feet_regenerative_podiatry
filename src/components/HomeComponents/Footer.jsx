@@ -10,6 +10,8 @@ import {
 } from "lucide-react";
 import Dr2FeetLogo from "../../assets/Dr2FeetLogo";
 import { useNavigate } from "react-router-dom";
+import LogoWall from "../../assets/bg-logo.jpeg";
+
 
 export default function Footer({ onOpenBooking }) {
   const [subscribed, setSubscribed] = useState(false);
@@ -58,7 +60,7 @@ export default function Footer({ onOpenBooking }) {
                 textTransform: "uppercase",
               }}
             >
-              OUR MANHATTAN HEADQUARTERS
+              OUR FLORIDA HEADQUARTERS
             </span>
             <h3
               className="font-serif text-gold-gradient"
@@ -68,7 +70,7 @@ export default function Footer({ onOpenBooking }) {
                 marginBottom: "12px",
               }}
             >
-              Experience Dr. 2 Feet Regenerative Podiatry
+              Experience Florida Foot Institute, Regenerative Foot and Ankle Medicine
             </h3>
             <p
               style={{
@@ -96,8 +98,8 @@ export default function Footer({ onOpenBooking }) {
             }}
           >
             <img
-              src="/assets/dr2feet_logo.png"
-              alt="Dr. 2 Feet Wall Logo Practice"
+              src={LogoWall}
+              alt="Florida Foot Institute Wall Logo Practice"
               style={{
                 width: "100%",
                 // height: "220px",
@@ -131,7 +133,7 @@ export default function Footer({ onOpenBooking }) {
                 marginBottom: "20px",
               }}
             >
-              Manhattan's flagship practice for minimally invasive foot surgery,
+              Florida's flagship practice for minimally invasive foot surgery,
               aesthetic toe correction, and cellular stem cell regeneration.
             </p>
             <div
@@ -354,7 +356,7 @@ export default function Footer({ onOpenBooking }) {
           }}
         >
           <div>
-            © {new Date().getFullYear()} Dr. 2 Feet Regenerative Podiatry. All
+            © {new Date().getFullYear()} Florida Foot Institute, Regenerative Foot and Ankle Medicine. All
             Rights Reserved.
           </div>
 

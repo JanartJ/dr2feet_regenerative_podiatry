@@ -8,7 +8,7 @@ export default function PatientExperience() {
   const galleryImages = [
     {
       url: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=1200',
-      title: 'Luxury Manhattan Patient Lounge',
+      title: 'Luxury Florida Patient Lounge',
       desc: 'Designed with Italian leather seating, high-speed Wi-Fi, and private refreshment concierge.'
     },
     {
@@ -57,7 +57,7 @@ export default function PatientExperience() {
 
           <p style={{ fontSize: '1.1rem', color: '#A0A5B0', lineHeight: 1.65 }}>
             From your initial consultation to post-operative recovery, experience white-glove 
-            concierge care in Manhattan's most sophisticated medical environment.
+            concierge care in Florida's most sophisticated medical environment.
           </p>
         </div>
 

@@ -27,7 +27,7 @@ export default function HeroSection({ onOpenBooking }) {
     { label: "Procedures Performed", value: "15,000+" },
     { label: "Patient Satisfaction Rate", value: "99.4%" },
     { label: "Verified 5-Star Reviews", value: "1,250+" },
-    { label: "Manhattan Surgery Suites", value: "2 Locations" },
+    { label: "Florida Surgery Suites", value: "2 Locations" },
   ];
 
   return (
@@ -97,7 +97,7 @@ export default function HeroSection({ onOpenBooking }) {
             transition={{ duration: 0.6 }}
             className="section-badge"
           >
-            <Sparkles size={14} /> Manhattan's Top Podiatric Surgeons
+            <Sparkles size={14} /> Florida's Top Podiatric Surgeons
           </motion.div>
 
           {/* Main Headline */}

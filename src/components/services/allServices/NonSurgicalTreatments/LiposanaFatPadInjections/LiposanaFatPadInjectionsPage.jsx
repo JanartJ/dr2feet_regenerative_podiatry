@@ -80,7 +80,7 @@ const atAGlanceItems = [
     "Results",
     "Immediate cushioning with continued tissue integration"
   ],
-  ["08", "Locations", "Midtown and Downtown Manhattan"]
+  ["08", "Locations", "Midtown and Florida"]
 ];
 
 const symptomItems = [
@@ -311,7 +311,7 @@ export default function LiposanaFatPadInjectionsPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              LIPOSANA FAT PAD INJECTIONS · MANHATTAN, NYC
+              LIPOSANA FAT PAD INJECTIONS · FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">
@@ -321,7 +321,7 @@ export default function LiposanaFatPadInjectionsPage() {
             <p>
               When the natural padding beneath your foot wears thin, every
               surface starts to feel harder. Liposana fat pad injections at
-              Dr. 2 Feet Regenerative Podiatry restore human adipose tissue where cushioning has
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine restore human adipose tissue where cushioning has
               been lost.
             </p>
 
@@ -350,7 +350,7 @@ export default function LiposanaFatPadInjectionsPage() {
             }}
           >
             <span className="eyebrow">
-              LIPOSANA FAT PAD RESTORATION AT Dr. 2 Feet Regenerative Podiatry
+              LIPOSANA FAT PAD RESTORATION AT Florida Foot Institute, Regenerative Foot and Ankle Medicine
             </span>
 
             <h2 className="capitalize-text">What Is Liposana?</h2>
@@ -560,7 +560,7 @@ export default function LiposanaFatPadInjectionsPage() {
             Metatarsalgia describes pain in the ball of the foot, but fat pad
             atrophy is only one possible cause—similar discomfort can come from
             Morton’s neuroma, a plantar plate injury, arthritis, sesamoiditis,
-            bursitis, or stress fractures. Dr. 2 Feet Regenerative Podiatry reviews your medical
+            bursitis, or stress fractures. Florida Foot Institute, Regenerative Foot and Ankle Medicine reviews your medical
             history, footwear, and daily routine, examines calluses and pressure
             points, and may use X-rays, ultrasound, or MRI to rule out other
             conditions.
@@ -893,7 +893,7 @@ export default function LiposanaFatPadInjectionsPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -914,7 +914,7 @@ export default function LiposanaFatPadInjectionsPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -922,7 +922,7 @@ export default function LiposanaFatPadInjectionsPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices to confirm whether
+            Visit our Midtown or Florida offices to confirm whether
             fat pad atrophy is causing your pain and explore whether Liposana
             fat pad restoration is right for you.
           </p>
@@ -1008,7 +1008,7 @@ export default function LiposanaFatPadInjectionsPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="liposana-locations">
+      {/* <section className="locations-section" id="liposana-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -1019,7 +1019,7 @@ export default function LiposanaFatPadInjectionsPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1031,9 +1031,9 @@ export default function LiposanaFatPadInjectionsPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1050,9 +1050,9 @@ export default function LiposanaFatPadInjectionsPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1062,7 +1062,7 @@ export default function LiposanaFatPadInjectionsPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

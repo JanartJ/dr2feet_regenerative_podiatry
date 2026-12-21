@@ -70,7 +70,7 @@ const therapyModalities = [
   },
   {
     title: "Achilles Tendonitis Therapy",
-    text: "At Dr. 2 Feet Regenerative Podiatry, both passive and active physical therapy modalities—including the Graston Technique—are administered to the Achilles tendon to effectively treat Achilles Tendonitis."
+    text: "At Florida Foot Institute, Regenerative Foot and Ankle Medicine, both passive and active physical therapy modalities—including the Graston Technique—are administered to the Achilles tendon to effectively treat Achilles Tendonitis."
   }
 ];
 
@@ -218,14 +218,14 @@ export default function PhysicalTherapyPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Physical Therapy</h1>
 
             <p>
               Restore strength and flexibility with in-office passive and active
-              physical therapy modalities at Dr. 2 Feet Regenerative Podiatry.
+              physical therapy modalities at Florida Foot Institute, Regenerative Foot and Ankle Medicine.
             </p>
 
             <a href="#consultation" className="gold-button">
@@ -259,7 +259,7 @@ export default function PhysicalTherapyPage() {
             </h2>
 
             <p>
-              At Dr. 2 Feet Regenerative Podiatry in NYC, physical therapy is offered as an
+              At Florida Foot Institute, Regenerative Foot and Ankle Medicine in NYC, physical therapy is offered as an
               in-office option to restore strength and flexibility to your foot
               and ankle. Our team combines muscle strengthening, range of motion
               exercises, and specialized techniques to calm inflammation and
@@ -370,7 +370,7 @@ export default function PhysicalTherapyPage() {
           </h2>
 
           <p>
-            At Dr. 2 Feet Regenerative Podiatry in NYC, physical therapy is offered as an
+            At Florida Foot Institute, Regenerative Foot and Ankle Medicine in NYC, physical therapy is offered as an
             in-office option to restore strength and flexibility to your foot.
           </p>
 
@@ -407,7 +407,7 @@ export default function PhysicalTherapyPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -428,7 +428,7 @@ export default function PhysicalTherapyPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -436,7 +436,7 @@ export default function PhysicalTherapyPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices to start a tailored
+            Visit our Midtown or Florida offices to start a tailored
             physical therapy plan for your foot or ankle recovery.
           </p>
 
@@ -451,7 +451,7 @@ export default function PhysicalTherapyPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="pt-locations">
+      {/* <section className="locations-section" id="pt-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -462,7 +462,7 @@ export default function PhysicalTherapyPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -474,9 +474,9 @@ export default function PhysicalTherapyPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -493,9 +493,9 @@ export default function PhysicalTherapyPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -505,7 +505,7 @@ export default function PhysicalTherapyPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

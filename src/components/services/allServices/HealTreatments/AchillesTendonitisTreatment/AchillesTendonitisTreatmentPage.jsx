@@ -82,7 +82,7 @@ const conservativeTreatments = [
   },
   {
     title: "Custom-Made Orthotic Devices",
-    text: "Custom orthotics made at Dr. 2 Feet Regenerative Podiatry using a state-of-the-art laser scanner."
+    text: "Custom orthotics made at Florida Foot Institute, Regenerative Foot and Ankle Medicine using a state-of-the-art laser scanner."
   },
   {
     title: "NSAIDs",
@@ -291,14 +291,14 @@ export default function AchillesTendonitisTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Achilles Tendonitis Treatment</h1>
 
             <p>
               Comprehensive conservative care and advanced minimally invasive
-              therapies at Dr. 2 Feet Regenerative Podiatry to relieve tendon pain and restore
+              therapies at Florida Foot Institute, Regenerative Foot and Ankle Medicine to relieve tendon pain and restore
               pain-free mobility.
             </p>
 
@@ -430,7 +430,7 @@ export default function AchillesTendonitisTreatmentPage() {
           </h2>
 
           <p>
-            Treating Achilles tendonitis at Dr. 2 Feet Regenerative Podiatry offers numerous
+            Treating Achilles tendonitis at Florida Foot Institute, Regenerative Foot and Ankle Medicine offers numerous
             benefits, primarily aimed at alleviating pain and restoring full
             functionality to the affected tendon. Through personalized treatment
             plans tailored to individual needs and the severity of the
@@ -717,7 +717,7 @@ export default function AchillesTendonitisTreatmentPage() {
             </h2>
 
             <p>
-              Dr. 2 Feet Regenerative Podiatry prides itself on offering the latest minimally
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine prides itself on offering the latest minimally
               invasive surgical and non-surgical treatments. Three of the most
               effective techniques include Shockwave Therapy (EPAT®), Tenex, and
               Regenerative Medicine injections.
@@ -741,7 +741,7 @@ export default function AchillesTendonitisTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -762,7 +762,7 @@ export default function AchillesTendonitisTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -770,7 +770,7 @@ export default function AchillesTendonitisTreatmentPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices for a personalized
+            Visit our Midtown or Florida offices for a personalized
             evaluation and comprehensive treatment plan.
           </p>
 
@@ -853,7 +853,7 @@ export default function AchillesTendonitisTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="achilles-locations">
+      {/* <section className="locations-section" id="achilles-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -864,7 +864,7 @@ export default function AchillesTendonitisTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -876,9 +876,9 @@ export default function AchillesTendonitisTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -895,9 +895,9 @@ export default function AchillesTendonitisTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -907,7 +907,7 @@ export default function AchillesTendonitisTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

@@ -14,7 +14,7 @@ export default function ReviewsSection() {
       category: 'BUNION',
       rating: 5,
       date: 'August 2026',
-      review: 'Dr. Rivera and his team at Dr. 2 Feet are absolute miracle workers. I had been terrified of bunion surgery for years after hearing nightmare stories. With Dr. Rivera, I walked out of the surgical suite 30 minutes later! Micro-incision healed so perfectly you literally cannot see a scar. I am back in heels with zero pain.',
+      review: 'Dr. Rivera and his team at Florida Foot Institute are absolute miracle workers. I had been terrified of bunion surgery for years after hearing nightmare stories. With Dr. Rivera, I walked out of the surgical suite 30 minutes later! Micro-incision healed so perfectly you literally cannot see a scar. I am back in heels with zero pain.',
       verified: 'Verified Zocdoc Patient'
     },
     {
@@ -24,7 +24,7 @@ export default function ReviewsSection() {
       category: 'REGENERATIVE',
       rating: 5,
       date: 'July 2026',
-      review: 'As a marathon runner, chronic Achilles tendonitis threatened to end my training. Dr. Sarah Lin recommended high-concentration PRP injections. After 3 weeks, the inflammation was completely gone. Completed the NYC Marathon pain-free thanks to Dr. 2 Feet!',
+      review: 'As a marathon runner, chronic Achilles tendonitis threatened to end my training. Dr. Sarah Lin recommended high-concentration PRP injections. After 3 weeks, the inflammation was completely gone. Completed the NYC Marathon pain-free thanks to Florida Foot Institute!',
       verified: 'Verified Google Reviewer'
     },
     {
@@ -44,7 +44,7 @@ export default function ReviewsSection() {
       category: 'SPORTS',
       rating: 5,
       date: 'August 2026',
-      review: 'Dr. Vance fixed a severe ankle ligament tear that 2 other doctors wanted to do open surgery on. His arthroscopic technique was flawless. Back on the basketball court in 4 weeks. Best podiatrist in Manhattan.',
+      review: 'Dr. Vance fixed a severe ankle ligament tear that 2 other doctors wanted to do open surgery on. His arthroscopic technique was flawless. Back on the basketball court in 4 weeks. Best podiatrist in Florida.',
       verified: 'Verified Castle Connolly Review'
     }
   ];
@@ -74,7 +74,7 @@ export default function ReviewsSection() {
         {/* Header */}
         <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 50px' }}>
           <span className="section-badge">
-            <Star size={14} /> Dr. 2 Feet Reviews
+            <Star size={14} /> Florida Foot Institute Reviews
           </span>
 
           <h2 
@@ -93,7 +93,7 @@ export default function ReviewsSection() {
           </h2>
 
           <p style={{ fontSize: '1.1rem', color: 'var(--text-dark-secondary)' }}>
-            Over 1,200 verified 5-star ratings across Manhattan's leading healthcare platforms.
+            Over 1,200 verified 5-star ratings across Florida's leading healthcare platforms.
           </p>
         </div>
 

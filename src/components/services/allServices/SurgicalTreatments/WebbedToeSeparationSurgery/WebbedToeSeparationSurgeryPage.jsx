@@ -91,7 +91,7 @@ const faqItems = [
   {
     question: "How much does Webbed Toe Separation Surgery Cost?",
     answer:
-      "The price varies depending on the extent of the surgery and how many toes require surgery. Your insurance provider should cover some or all of the cost. To find out more, make sure to contact Dr. 2 Feet Regenerative Podiatry for a consultation to get a precise quote."
+      "The price varies depending on the extent of the surgery and how many toes require surgery. Your insurance provider should cover some or all of the cost. To find out more, make sure to contact Florida Foot Institute, Regenerative Foot and Ankle Medicine for a consultation to get a precise quote."
   }
 ];
 
@@ -244,13 +244,13 @@ export default function WebbedToeSeparationSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Webbed Toe Separation Surgery</h1>
 
             <p>
-              Permanent separation of fused toes at Dr. 2 Feet Regenerative Podiatry to support
+              Permanent separation of fused toes at Florida Foot Institute, Regenerative Foot and Ankle Medicine to support
               confidence, natural appearance, and independent toe movement.
             </p>
 
@@ -296,7 +296,7 @@ export default function WebbedToeSeparationSurgeryPage() {
             <p>
               On occasion, there may be multiple toes fused together. While
               it’s common for just the soft tissue and skin to be fused, it is
-              possible for the bones to also be connected. At Dr. 2 Feet Regenerative Podiatry in
+              possible for the bones to also be connected. At Florida Foot Institute, Regenerative Foot and Ankle Medicine in
               New York City, Webbed Toe Separation Surgery is a common operation
               for this kind of condition.
             </p>
@@ -428,7 +428,7 @@ export default function WebbedToeSeparationSurgeryPage() {
         >
           <img
             src={IMAGES.doctor}
-            alt="Consultation with Dr. 2 Feet Regenerative Podiatry specialist"
+            alt="Consultation with Florida Foot Institute, Regenerative Foot and Ankle Medicine specialist"
           />
         </motion.div>
       </section>
@@ -611,7 +611,7 @@ export default function WebbedToeSeparationSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -632,7 +632,7 @@ export default function WebbedToeSeparationSurgeryPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -641,8 +641,8 @@ export default function WebbedToeSeparationSurgeryPage() {
 
           <p>
             If you’re interested in webbed toe separation surgery for yourself
-            or your child, contact Dr. 2 Feet Regenerative Podiatry in Midtown or Downtown
-            Manhattan to verify eligibility and discuss your options.
+            or your child, contact Florida Foot Institute, Regenerative Foot and Ankle Medicine in Midtown or Downtown
+            Florida to verify eligibility and discuss your options.
           </p>
 
           <button className="gold-button" type="button">
@@ -724,7 +724,7 @@ export default function WebbedToeSeparationSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="webbed-locations">
+      {/* <section className="locations-section" id="webbed-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -735,7 +735,7 @@ export default function WebbedToeSeparationSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -747,9 +747,9 @@ export default function WebbedToeSeparationSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -766,9 +766,9 @@ export default function WebbedToeSeparationSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -778,7 +778,7 @@ export default function WebbedToeSeparationSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

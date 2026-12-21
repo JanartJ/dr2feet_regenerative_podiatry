@@ -223,7 +223,7 @@ export default function GrastonTechniquePage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Graston Technique</h1>
@@ -267,7 +267,7 @@ export default function GrastonTechniquePage() {
             <p>
               The Graston Technique® (GT) therapy is a highly successful
               patented physical therapy technique utilized by our licensed
-              physicians at Dr. 2 Feet Regenerative Podiatry, to treat all soft tissue
+              physicians at Florida Foot Institute, Regenerative Foot and Ankle Medicine, to treat all soft tissue
               conditions, whether they are acute, chronic, or post-surgical.
             </p>
 
@@ -310,7 +310,7 @@ export default function GrastonTechniquePage() {
           </h2>
 
           <p>
-            Our Manhattan physicians use the Graston Technique to address a wide
+            Our Florida physicians use the Graston Technique to address a wide
             range of acute, chronic, and post-surgical soft tissue conditions.
           </p>
         </motion.div>
@@ -384,7 +384,7 @@ export default function GrastonTechniquePage() {
                 Does the Graston Technique Hurt?
               </h3>
               <p>
-                When administered by a provider at Dr. 2 Feet Regenerative Podiatry in New York
+                When administered by a provider at Florida Foot Institute, Regenerative Foot and Ankle Medicine in New York
                 City, Graston Technique therapy is administered to your comfort
                 and pain tolerance. Your doctor will work with you to determine
                 what is appropriate for your condition.
@@ -487,7 +487,7 @@ export default function GrastonTechniquePage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -508,7 +508,7 @@ export default function GrastonTechniquePage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -516,7 +516,7 @@ export default function GrastonTechniquePage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices to find out if
+            Visit our Midtown or Florida offices to find out if
             Graston Technique therapy is right for your foot or ankle condition.
           </p>
 
@@ -531,7 +531,7 @@ export default function GrastonTechniquePage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="graston-locations">
+      {/* <section className="locations-section" id="graston-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -542,7 +542,7 @@ export default function GrastonTechniquePage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -554,9 +554,9 @@ export default function GrastonTechniquePage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -573,9 +573,9 @@ export default function GrastonTechniquePage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -585,7 +585,7 @@ export default function GrastonTechniquePage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

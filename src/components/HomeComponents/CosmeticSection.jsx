@@ -28,7 +28,7 @@ export default function CosmeticSection({ onOpenBooking }) {
       tag: 'LUXURY COMFORT',
       image: 'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&q=80&w=800',
       description: 'Injectable bio-cushioning (Sculptra / Dermal Matrix) restores natural padding beneath the ball of the foot for painless stiletto wear.',
-      details: 'Popular among Manhattan executives and runway models looking to wear luxury high heels comfortably for 12+ hours.'
+      details: 'Popular among Florida executives and runway models looking to wear luxury high heels comfortably for 12+ hours.'
     },
     {
       id: 'toe-shortening',
@@ -78,7 +78,7 @@ export default function CosmeticSection({ onOpenBooking }) {
             }}
           >
             Cosmetic Foot Surgery <br />
-            <span style={{ color: 'var(--gold-dark)', fontStyle: 'italic' }}>In Manhattan, NY</span>
+            <span style={{ color: 'var(--gold-dark)', fontStyle: 'italic' }}>In Florida, NY</span>
           </h2>
 
           <p style={{ fontSize: '1.1rem', color: 'var(--text-dark-secondary)', lineHeight: 1.65 }}>

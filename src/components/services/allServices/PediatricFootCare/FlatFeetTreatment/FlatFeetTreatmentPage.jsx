@@ -226,14 +226,14 @@ export default function FlatFeetTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Flat Feet Treatment</h1>
 
             <p>
-              Taking care of your foot is important. Manhattan podiatrist Dr.
-              Miguel Cunha and the team at Dr. 2 Feet Regenerative Podiatry provide arch
+              Taking care of your foot is important. Florida podiatrist Dr.
+              Miguel Cunha and the team at Florida Foot Institute, Regenerative Foot and Ankle Medicine provide arch
               supports, therapies, and tailored treatments for flat feet.
             </p>
 
@@ -426,7 +426,7 @@ export default function FlatFeetTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -447,7 +447,7 @@ export default function FlatFeetTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -455,8 +455,8 @@ export default function FlatFeetTreatmentPage() {
           </h2>
 
           <p>
-            Meet with Dr. Miguel Cunha and the team at Dr. 2 Feet Regenerative Podiatry in
-            Midtown or Downtown Manhattan for a thorough evaluation and tailored
+            Meet with Dr. Miguel Cunha and the team at Florida Foot Institute, Regenerative Foot and Ankle Medicine in
+            Midtown or Florida for a thorough evaluation and tailored
             treatment plan.
           </p>
 
@@ -471,7 +471,7 @@ export default function FlatFeetTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="flatfeet-locations">
+      {/* <section className="locations-section" id="flatfeet-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -482,7 +482,7 @@ export default function FlatFeetTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -494,9 +494,9 @@ export default function FlatFeetTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -513,9 +513,9 @@ export default function FlatFeetTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -525,7 +525,7 @@ export default function FlatFeetTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

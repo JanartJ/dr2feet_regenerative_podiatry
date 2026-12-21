@@ -10,7 +10,7 @@ import {
   Activity,
 } from "lucide-react";
 
-export default function Banner({ onOpenBooking,title, content, subtitle = "Manhattan's Top Podiatric Surgeons" }) {
+export default function Banner({ onOpenBooking,title, content, subtitle = "Florida's Top Podiatric Surgeons" }) {
   const procedureTicker = [
     "Minimally Invasive Bunion Surgery",
     "Stem Cell & Exosome Therapy",
@@ -27,7 +27,7 @@ export default function Banner({ onOpenBooking,title, content, subtitle = "Manha
     { label: "Procedures Performed", value: "15,000+" },
     { label: "Patient Satisfaction Rate", value: "99.4%" },
     { label: "Verified 5-Star Reviews", value: "1,250+" },
-    { label: "Manhattan Surgery Suites", value: "2 Locations" },
+    { label: "Florida Surgery Suites", value: "2 Locations" },
   ];
 
   return (

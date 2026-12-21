@@ -66,7 +66,7 @@ const preventionTips = [
 const treatmentSteps = [
   {
     title: "01. Diagnosis & Nail Biopsy",
-    text: "At Dr. 2 Feet Regenerative Podiatry we properly diagnose the cause of toenail problems with a simple nail biopsy to confirm under microscopic evaluation the potential presence of a fungal infection. Treatment depends on the organism, severity, and overall health status."
+    text: "At Florida Foot Institute, Regenerative Foot and Ankle Medicine we properly diagnose the cause of toenail problems with a simple nail biopsy to confirm under microscopic evaluation the potential presence of a fungal infection. Treatment depends on the organism, severity, and overall health status."
   },
   {
     title: "02. Debridement & Trimming",
@@ -224,7 +224,7 @@ export default function NailFungusTreatmentsPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Nail Fungus Treatments</h1>
@@ -452,7 +452,7 @@ export default function NailFungusTreatmentsPage() {
           <h2 className="capitalize-text">ClearANail Procedure</h2>
 
           <p>
-            At Dr. 2 Feet Regenerative Podiatry we take pride in offering the latest technology
+            At Florida Foot Institute, Regenerative Foot and Ankle Medicine we take pride in offering the latest technology
             to treat nail fungus. This is the reason we no longer offer Laser
             Nail Fungus Removal because it is not efficacious. ClearANail is a
             safe and painless new procedure that changes the way nail fungus is
@@ -465,7 +465,7 @@ export default function NailFungusTreatmentsPage() {
             treatment to reach in higher concentration levels. These CMP
             pathways allow for increased efficiency of the treatment without any
             soft tissue injury. After being treated for nail fungus, New York
-            City based podiatrists at Dr. 2 Feet Regenerative Podiatry have seen results in as
+            City based podiatrists at Florida Foot Institute, Regenerative Foot and Ankle Medicine have seen results in as
             early as 2–8 weeks with no recovery time needed!
           </p>
 
@@ -503,7 +503,7 @@ export default function NailFungusTreatmentsPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -524,7 +524,7 @@ export default function NailFungusTreatmentsPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -532,7 +532,7 @@ export default function NailFungusTreatmentsPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices for a microscopic
+            Visit our Midtown or Florida offices for a microscopic
             nail evaluation and a tailored ClearANail or medical treatment plan.
           </p>
 
@@ -547,7 +547,7 @@ export default function NailFungusTreatmentsPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="fungus-locations">
+      {/* <section className="locations-section" id="fungus-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -558,7 +558,7 @@ export default function NailFungusTreatmentsPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -570,9 +570,9 @@ export default function NailFungusTreatmentsPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -589,9 +589,9 @@ export default function NailFungusTreatmentsPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -601,7 +601,7 @@ export default function NailFungusTreatmentsPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

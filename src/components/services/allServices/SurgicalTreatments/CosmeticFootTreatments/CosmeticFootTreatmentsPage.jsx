@@ -287,7 +287,7 @@ export default function CosmeticFootTreatmentsPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Cosmetic Foot Treatments</h1>
@@ -450,7 +450,7 @@ export default function CosmeticFootTreatmentsPage() {
 
           <p>
             Because there are various types of treatments, you will need to
-            contact Dr. 2 Feet Regenerative Podiatry in New York City to schedule a consultation.
+            contact Florida Foot Institute, Regenerative Foot and Ankle Medicine in New York City to schedule a consultation.
             This allows a medical professional to examine your foot, review your
             medical history, and discuss what you would like done to verify your
             eligibility. Call or email today.
@@ -479,7 +479,7 @@ export default function CosmeticFootTreatmentsPage() {
         >
           <img
             src={IMAGES.consultation}
-            alt="Consultation with Dr. 2 Feet Regenerative Podiatry specialist"
+            alt="Consultation with Florida Foot Institute, Regenerative Foot and Ankle Medicine specialist"
           />
         </motion.div>
       </section>
@@ -505,7 +505,7 @@ export default function CosmeticFootTreatmentsPage() {
 
             <p>
               There are numerous cosmetic foot treatments available, which can
-              treat a host of issues. Here’s a list of what Dr. 2 Feet Regenerative Podiatry can
+              treat a host of issues. Here’s a list of what Florida Foot Institute, Regenerative Foot and Ankle Medicine can
               offer.
             </p>
           </motion.div>
@@ -662,7 +662,7 @@ export default function CosmeticFootTreatmentsPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -692,10 +692,10 @@ export default function CosmeticFootTreatmentsPage() {
 
           <p>
             Whether you have a visible deformity you wish to correct, or you are
-            simply interested in reshaping your feet, at Dr. 2 Feet Regenerative Podiatry in New
+            simply interested in reshaping your feet, at Florida Foot Institute, Regenerative Foot and Ankle Medicine in New
             York City cosmetic foot treatments may provide the solution you’re
             looking for. To find out more about specific cosmetic foot
-            treatments that may be right for you, call or email Dr. 2 Feet Regenerative Podiatry
+            treatments that may be right for you, call or email Florida Foot Institute, Regenerative Foot and Ankle Medicine
             and set up your consultation today.
           </p>
 
@@ -778,7 +778,7 @@ export default function CosmeticFootTreatmentsPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="cosmetic-locations">
+      {/* <section className="locations-section" id="cosmetic-locations">
         <div className="cosmetic-container">
           <motion.div
             className="locations-heading"
@@ -789,7 +789,7 @@ export default function CosmeticFootTreatmentsPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -801,9 +801,9 @@ export default function CosmeticFootTreatmentsPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -820,9 +820,9 @@ export default function CosmeticFootTreatmentsPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -832,7 +832,7 @@ export default function CosmeticFootTreatmentsPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

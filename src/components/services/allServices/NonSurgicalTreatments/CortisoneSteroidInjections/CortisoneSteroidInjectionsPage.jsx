@@ -182,7 +182,7 @@ const faqItems = [
   {
     question: "How much do cortisone shots cost in NYC?",
     answer:
-      "Pricing reflects the complexity of your evaluation and whether we need to use ultrasound imaging to place the medicine accurately. Dr. 2 Feet Regenerative Podiatry accepts most PPO insurance plans and Medicare. Our team checks your specific benefits before you arrive, so you know exactly what to expect with what may be covered by insurance and what will be paid out of pocket."
+      "Pricing reflects the complexity of your evaluation and whether we need to use ultrasound imaging to place the medicine accurately. Florida Foot Institute, Regenerative Foot and Ankle Medicine accepts most PPO insurance plans and Medicare. Our team checks your specific benefits before you arrive, so you know exactly what to expect with what may be covered by insurance and what will be paid out of pocket."
   },
   {
     question: "How many cortisone shots can you safely get in your foot?",
@@ -369,7 +369,7 @@ export default function CortisoneSteroidInjectionsPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              CORTISONE STEROID INJECTIONS · MANHATTAN, NYC
+              CORTISONE STEROID INJECTIONS · FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">
@@ -378,7 +378,7 @@ export default function CortisoneSteroidInjectionsPage() {
 
             <p>
               Navigating New York City with foot pain can be a nightmare. At
-              Dr. 2 Feet Regenerative Podiatry, we use ultrasound-guided cortisone injections to
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine, we use ultrasound-guided cortisone injections to
               deliver rapid relief right where the pain originates so you can
               step back out without constant pain.
             </p>
@@ -408,7 +408,7 @@ export default function CortisoneSteroidInjectionsPage() {
             }}
           >
             <span className="eyebrow">
-              CORTISONE STEROID INJECTIONS AT Dr. 2 Feet Regenerative Podiatry
+              CORTISONE STEROID INJECTIONS AT Florida Foot Institute, Regenerative Foot and Ankle Medicine
             </span>
 
             <h2 className="capitalize-text">
@@ -853,7 +853,7 @@ export default function CortisoneSteroidInjectionsPage() {
         >
           <img
             src={IMAGES.consultation}
-            alt="Ultrasound-guided cortisone injection appointment at Dr. 2 Feet Regenerative Podiatry"
+            alt="Ultrasound-guided cortisone injection appointment at Florida Foot Institute, Regenerative Foot and Ankle Medicine"
           />
         </motion.div>
       </section>
@@ -1036,7 +1036,7 @@ export default function CortisoneSteroidInjectionsPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -1057,14 +1057,14 @@ export default function CortisoneSteroidInjectionsPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            WHY CHOOSE Dr. 2 Feet Regenerative Podiatry
+            WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine
           </span>
 
           <h2 className="capitalize-text">Reclaim Your Stride</h2>
 
           <p>
             By combining specialized anatomical knowledge with advanced
-            ultrasound guidance, our board-certified Manhattan podiatrists
+            ultrasound guidance, our board-certified Florida podiatrists
             deliver medication precisely while protecting your fat pads and
             vital tendons. Schedule your appointment today to clear your pain
             path and move forward with clarity.
@@ -1153,7 +1153,7 @@ export default function CortisoneSteroidInjectionsPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="cortisone-locations">
+      {/* <section className="locations-section" id="cortisone-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -1164,7 +1164,7 @@ export default function CortisoneSteroidInjectionsPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1176,9 +1176,9 @@ export default function CortisoneSteroidInjectionsPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1195,9 +1195,9 @@ export default function CortisoneSteroidInjectionsPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1207,7 +1207,7 @@ export default function CortisoneSteroidInjectionsPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

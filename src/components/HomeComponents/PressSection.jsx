@@ -6,8 +6,8 @@ export default function PressSection() {
   const pressFeatures = [
     {
       outlet: 'ELLE',
-      headline: 'The High-Heel Savior: Inside Manhattan’s Scarless Foot Surgery Miracle',
-      quote: 'Dr. 2 Feet has fundamentally revolutionized foot aesthetics with micro-incision bunion corrections that leave zero visible scarring.',
+      headline: 'The High-Heel Savior: Inside Florida’s Scarless Foot Surgery Miracle',
+      quote: 'Florida Foot Institute has fundamentally revolutionized foot aesthetics with micro-incision bunion corrections that leave zero visible scarring.',
       category: 'Cosmetic & Aesthetic Surgery'
     },
     {
@@ -19,13 +19,13 @@ export default function PressSection() {
     {
       outlet: 'MEN’S HEALTH',
       headline: 'Back on the Track in 14 Days: Rapid Ankle & Heel Recovery',
-      quote: 'For endurance runners and athletes, Dr. 2 Feet offers the fastest return-to-sport surgical protocols in the Tri-State area.',
+      quote: 'For endurance runners and athletes, Florida Foot Institute offers the fastest return-to-sport surgical protocols in the Tri-State area.',
       category: 'Sports Medicine'
     },
     {
       outlet: 'HARPER’S BAZAAR',
       headline: 'The Secret To Flawless Feet Before Gala Season',
-      quote: 'Painless Onyfix nail restructuring and cosmetic toe reshaping have made this Manhattan practice the premier destination.',
+      quote: 'Painless Onyfix nail restructuring and cosmetic toe reshaping have made this Florida practice the premier destination.',
       category: 'Luxury Foot Care'
     }
   ];

@@ -8,7 +8,7 @@ export default function MinimallyInvasiveSection({ onOpenBooking }) {
   const comparisonData = {
     minimally: {
       title: 'Minimally Invasive Micro-Incision Surgery',
-      subtitle: 'Advanced fluoroscopic micro-pin technology pioneered at Dr. 2 Feet.',
+      subtitle: 'Advanced fluoroscopic micro-pin technology pioneered at Florida Foot Institute.',
       features: [
         { title: 'Incision Size', detail: 'Micro-incisions under 3mm (virtually invisible)' },
         { title: 'Anesthesia', detail: 'Local twilight sedation — no general anesthesia risks' },
@@ -33,7 +33,7 @@ export default function MinimallyInvasiveSection({ onOpenBooking }) {
   };
 
   const recoveryTimeline = [
-    { day: 'DAY 1', title: 'Walk Out On Your Own', desc: 'Walk out of our Manhattan surgical suite wearing a sleek post-op shoe.' },
+    { day: 'DAY 1', title: 'Walk Out On Your Own', desc: 'Walk out of our Florida surgical suite wearing a sleek post-op shoe.' },
     { day: 'WEEK 2', title: 'Return To Office & Work', desc: 'Transition back to regular footwear and return to office routine.' },
     { day: 'WEEK 4-6', title: 'Full Athletic & Shoe Freedom', desc: 'Resume running, workout classes, high heels, and sports activity.' }
   ];

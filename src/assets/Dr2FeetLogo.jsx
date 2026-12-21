@@ -1,11 +1,13 @@
 import React from "react";
-import dr2feetLogo from "../assets/dr2feet_logo.png";
+// import dr2feetLogo from "../assets/dr2feet_logo.png";
+import dr2feetLogo from "../assets/nobg-logo.jpeg";
+
 
 /**
  * Dr2FeetLogo Component
  * Replicates the logo from the user's uploaded image:
  * - Footprint outer silhouette with anatomical bone structure in metallic gold
- * - Bold dark/gold lettering: "Dr. 2 Feet"
+ * - Bold dark/gold lettering: "Florida Foot Institute"
  * - Gold EKG heartbeat line underneath
  * - "REGENERATIVE PODIATRY" subtext
  */
@@ -29,7 +31,7 @@ export default function Dr2FeetLogo({
     >
       <img
         src={dr2feetLogo}
-        alt="Dr. 2 Feet"
+        alt="Florida Foot Institute"
         style={{ height: "100%", width: "auto", overflow: "visible" }}
       />
       {/* <svg 
@@ -87,7 +89,7 @@ export default function Dr2FeetLogo({
           </g>
         </g>
 
-        {/* --- TEXT: "Dr. 2 Feet" ---
+        {/* --- TEXT: "Florida Foot Institute" ---
         {/* "Dr." 
         <text
           x="120"

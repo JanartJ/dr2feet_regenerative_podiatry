@@ -7,15 +7,15 @@ export default function FAQSection() {
 
   const faqs = [
     {
-      q: 'Who is the best podiatrist and foot surgeon in Manhattan?',
-      a: 'Dr. Miguel Rivera and the surgical team at Dr. 2 Feet are consistently ranked among Manhattan’s top podiatrists by Castle Connolly, Vitals, and Healthgrades. They specialize in virtually scarless minimally invasive foot surgery and advanced stem cell treatments.'
+      q: 'Who is the best podiatrist and foot surgeon in Florida?',
+      a: 'Dr. Miguel Rivera and the surgical team at Florida Foot Institute are consistently ranked among Florida’s top podiatrists by Castle Connolly, Vitals, and Healthgrades. They specialize in virtually scarless minimally invasive foot surgery and advanced stem cell treatments.'
     },
     {
       q: 'What makes Minimally Invasive Foot Surgery superior to traditional open surgery?',
       a: 'Minimally invasive foot surgery uses micro-incisions under 3mm and live fluoroscopy. Because muscle and soft tissue are preserved, patients experience 80% less swelling, immediate same-day walking capability, and virtually invisible scars.'
     },
     {
-      q: 'Does Dr. 2 Feet accept commercial medical insurance?',
+      q: 'Does Florida Foot Institute accept commercial medical insurance?',
       a: 'Yes, we accept major commercial PPO medical insurance plans (Aetna, Cigna, Blue Cross Blue Shield, UnitedHealthcare, Medicare). Our billing department performs instant out-of-network benefit verification prior to your visit.'
     },
     {
@@ -23,7 +23,7 @@ export default function FAQSection() {
       a: 'With our proprietary Micro-Bunionectomy, most patients walk out of surgery immediately in a protective shoe, return to office work in 1 to 2 weeks, and transition back to athletic sneakers, running, and high heels within 4 to 6 weeks.'
     },
     {
-      q: 'What should I bring to my initial consultation at Dr. 2 Feet?',
+      q: 'What should I bring to my initial consultation at Florida Foot Institute?',
       a: 'Please bring a valid photo ID, your current insurance card, a list of current medications, and any prior X-rays or MRI reports of your feet or ankles if available. We also perform on-site digital X-rays.'
     },
     {
@@ -52,7 +52,7 @@ export default function FAQSection() {
               marginBottom: '20px'
             }}
           >
-            Manhattan Podiatry <br />
+            Florida Podiatry <br />
             <span className="shimmer-text" style={{ fontStyle: 'italic' }}>Questions & Answers</span>
           </h2>
         </div>

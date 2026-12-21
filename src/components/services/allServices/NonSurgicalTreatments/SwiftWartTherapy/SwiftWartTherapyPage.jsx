@@ -227,13 +227,13 @@ export default function SwiftWartTherapyPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Swift Wart Therapy</h1>
 
             <p>
-              An FDA-approved microwave energy treatment at Dr. 2 Feet Regenerative Podiatry that
+              An FDA-approved microwave energy treatment at Florida Foot Institute, Regenerative Foot and Ankle Medicine that
               stimulates your body’s immune response to target plantar warts at
               the root cause—with no anesthesia, bandages, or downtime.
             </p>
@@ -451,7 +451,7 @@ export default function SwiftWartTherapyPage() {
 
           <p>
             This outpatient procedure takes place right in the doctor’s office
-            at Dr. 2 Feet Regenerative Podiatry. There is no anesthesia necessary (not even a
+            at Florida Foot Institute, Regenerative Foot and Ankle Medicine. There is no anesthesia necessary (not even a
             topical numbing agent), which minimizes your time in the office.
           </p>
 
@@ -602,7 +602,7 @@ export default function SwiftWartTherapyPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -623,7 +623,7 @@ export default function SwiftWartTherapyPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -631,7 +631,7 @@ export default function SwiftWartTherapyPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices to verify your
+            Visit our Midtown or Florida offices to verify your
             eligibility and start a targeted, no-downtime treatment plan for
             plantar warts.
           </p>
@@ -715,7 +715,7 @@ export default function SwiftWartTherapyPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="swift-locations">
+      {/* <section className="locations-section" id="swift-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -726,7 +726,7 @@ export default function SwiftWartTherapyPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -738,9 +738,9 @@ export default function SwiftWartTherapyPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -757,9 +757,9 @@ export default function SwiftWartTherapyPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -769,7 +769,7 @@ export default function SwiftWartTherapyPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

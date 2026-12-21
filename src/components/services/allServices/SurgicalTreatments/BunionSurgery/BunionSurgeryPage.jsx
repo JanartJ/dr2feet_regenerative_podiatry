@@ -1062,7 +1062,7 @@ export default function BunionSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="bunion-locations">
+      {/* <section className="locations-section" id="bunion-locations">
         <div className="bunion-container">
           <motion.div
             className="locations-heading"
@@ -1073,7 +1073,7 @@ export default function BunionSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1085,7 +1085,7 @@ export default function BunionSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Manhattan Podiatry</h3>
+                <h3 className="capitalize-text">Florida Podiatry</h3>
 
                 <p>New York, NY</p>
 
@@ -1104,7 +1104,7 @@ export default function BunionSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Manhattan Podiatry</h3>
+                <h3 className="capitalize-text">Florida Podiatry</h3>
 
                 <p>New York, NY</p>
 
@@ -1116,7 +1116,7 @@ export default function BunionSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

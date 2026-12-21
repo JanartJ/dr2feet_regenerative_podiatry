@@ -301,14 +301,14 @@ export default function ShockwaveTherapyPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN
+              IN MIDTOWN AND DOWNTOWN FLORIDA
             </span>
 
             <h1 className="capitalize-text">Shockwave Therapy</h1>
 
             <p>
               FDA-cleared, non-invasive Extracorporeal Pulse Activation
-              Technology (EPAT) at Dr. 2 Feet Regenerative Podiatry to break down scar tissue,
+              Technology (EPAT) at Florida Foot Institute, Regenerative Foot and Ankle Medicine to break down scar tissue,
               stimulate healing, and eliminate chronic pain with zero downtime.
             </p>
 
@@ -348,7 +348,7 @@ export default function ShockwaveTherapyPage() {
               pressure waves to break down scar tissue and swelling, reduce
               pain, and increase the circulation of blood and growth factors to
               stimulate the growth of new plantar fascia. Here at Gotham
-              Footcare in Manhattan, Shockwave Therapy involves 4 to 6 in-office
+              Footcare in Florida, Shockwave Therapy involves 4 to 6 in-office
               sessions of approximately 10 minutes each, once a week.
             </p>
 
@@ -557,7 +557,7 @@ export default function ShockwaveTherapyPage() {
           <h2 className="capitalize-text">Is This Right for You?</h2>
 
           <p>
-            Most patients we see for Shockwave Therapy in our Manhattan offices
+            Most patients we see for Shockwave Therapy in our Florida offices
             fall into a specific category: they have tried everything else. This
             treatment is ideal for patients who have dealt with pain for months
             (or years) and haven't seen long-term results from traditional
@@ -845,7 +845,7 @@ export default function ShockwaveTherapyPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="epat-locations">
+      {/* <section className="locations-section" id="epat-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -856,7 +856,7 @@ export default function ShockwaveTherapyPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -868,9 +868,9 @@ export default function ShockwaveTherapyPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -887,9 +887,9 @@ export default function ShockwaveTherapyPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -899,7 +899,7 @@ export default function ShockwaveTherapyPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

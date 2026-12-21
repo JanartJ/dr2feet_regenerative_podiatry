@@ -70,7 +70,7 @@ export default function RegenerativeTreatments({ onOpenBooking }) {
 
           <p style={{ fontSize: '1.1rem', color: '#A0A5B0', lineHeight: 1.65 }}>
             Activate your body’s inherent healing capacity. Replace invasive major surgeries 
-            with targeted biological cellular therapies administered in our Manhattan clinic.
+            with targeted biological cellular therapies administered in our Florida clinic.
           </p>
         </div>
 

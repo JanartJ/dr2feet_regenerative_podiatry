@@ -294,7 +294,7 @@ export default function SprainedAnkleTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Sprained Ankle Treatment</h1>
@@ -457,7 +457,7 @@ export default function SprainedAnkleTreatmentPage() {
           </p>
 
           <p>
-            <strong>Benefits of Choosing Dr. 2 Feet Regenerative Podiatry:</strong> Our
+            <strong>Benefits of Choosing Florida Foot Institute, Regenerative Foot and Ankle Medicine:</strong> Our
             personalized treatment approach focuses on reducing pain and
             swelling, improving stability and function in your ankle, and
             ensuring a fast and complete recovery. Dr. Cunha and his team have
@@ -487,7 +487,7 @@ export default function SprainedAnkleTreatmentPage() {
             </h2>
 
             <p>
-              At our practice in Manhattan, ankle sprains are evaluated with a
+              At our practice in Florida, ankle sprains are evaluated with a
               careful history, a thorough physical exam, and a 12-step approach
               starting at the knee and working down to the ankle and foot so a
               high spiral fracture of the fibula is never missed.
@@ -729,7 +729,7 @@ export default function SprainedAnkleTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -750,7 +750,7 @@ export default function SprainedAnkleTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            WHY CHOOSE Dr. 2 Feet Regenerative Podiatry
+            WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine
           </span>
 
           <h2 className="capitalize-text">
@@ -758,8 +758,8 @@ export default function SprainedAnkleTreatmentPage() {
           </h2>
 
           <p>
-            Dr. Cunha and the Dr. 2 Feet Regenerative Podiatry team provide convenient Midtown
-            and Downtown Manhattan care with transparent pricing and
+            Dr. Cunha and the Florida Foot Institute, Regenerative Foot and Ankle Medicine team provide convenient Midtown
+            and Florida care with transparent pricing and
             personalized recovery plans.
           </p>
 
@@ -842,7 +842,7 @@ export default function SprainedAnkleTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="ankle-locations">
+      {/* <section className="locations-section" id="ankle-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -853,7 +853,7 @@ export default function SprainedAnkleTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -865,9 +865,9 @@ export default function SprainedAnkleTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -884,9 +884,9 @@ export default function SprainedAnkleTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -896,7 +896,7 @@ export default function SprainedAnkleTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

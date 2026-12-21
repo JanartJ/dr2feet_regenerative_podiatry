@@ -267,7 +267,7 @@ export default function DanceInjuryTreatmentsPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Dance Injury Treatments</h1>
@@ -348,7 +348,7 @@ export default function DanceInjuryTreatmentsPage() {
             <h2 className="capitalize-text">Types of Dance Injuries</h2>
 
             <p>
-              The expert medical specialists at Dr. 2 Feet Regenerative Podiatry are trained to
+              The expert medical specialists at Florida Foot Institute, Regenerative Foot and Ankle Medicine are trained to
               treat a host of dance injuries, including:
             </p>
           </motion.div>
@@ -483,7 +483,7 @@ export default function DanceInjuryTreatmentsPage() {
           </p>
 
           <p>
-            Your doctor at Dr. 2 Feet Regenerative Podiatry creates a specific treatment plan to
+            Your doctor at Florida Foot Institute, Regenerative Foot and Ankle Medicine creates a specific treatment plan to
             restore function and get you back to dancing as quickly and safely
             as possible. Recovery may take from a few weeks to several months,
             and some injuries may reoccur if you do not give yourself the time
@@ -513,7 +513,7 @@ export default function DanceInjuryTreatmentsPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -534,7 +534,7 @@ export default function DanceInjuryTreatmentsPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -542,7 +542,7 @@ export default function DanceInjuryTreatmentsPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices for an accurate
+            Visit our Midtown or Florida offices for an accurate
             diagnosis and a treatment plan built to get you back to dancing
             safely.
           </p>
@@ -626,7 +626,7 @@ export default function DanceInjuryTreatmentsPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="dance-locations">
+      {/* <section className="locations-section" id="dance-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -637,7 +637,7 @@ export default function DanceInjuryTreatmentsPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -649,9 +649,9 @@ export default function DanceInjuryTreatmentsPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -668,9 +668,9 @@ export default function DanceInjuryTreatmentsPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -680,7 +680,7 @@ export default function DanceInjuryTreatmentsPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

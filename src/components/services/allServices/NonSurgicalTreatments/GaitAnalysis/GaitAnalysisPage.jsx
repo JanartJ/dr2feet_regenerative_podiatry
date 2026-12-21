@@ -367,14 +367,14 @@ export default function GaitAnalysisPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Gait Analysis</h1>
 
             <p>
-              Every step tells a story. At Dr. 2 Feet Regenerative Podiatry, our podiatrists in
-              Manhattan use gait analysis to spot subtle inefficiencies in
+              Every step tells a story. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, our podiatrists in
+              Florida use gait analysis to spot subtle inefficiencies in
               stride, alignment, and foot mechanics before small problems become
               harder to ignore.
             </p>
@@ -827,7 +827,7 @@ export default function GaitAnalysisPage() {
           </h2>
 
           <p>
-            A Manhattan gait analysis appointment starts with listening to your
+            A Florida gait analysis appointment starts with listening to your
             symptoms, history, activity level, and footwear—followed by
             walking or running observation and a plain-language summary of
             findings. You may be a good candidate if:
@@ -907,7 +907,7 @@ export default function GaitAnalysisPage() {
 
             <p>
               A running store assessment is fine for general retail shoe
-              guidance, whereas a clinical gait analysis at Dr. 2 Feet Regenerative Podiatry
+              guidance, whereas a clinical gait analysis at Florida Foot Institute, Regenerative Foot and Ankle Medicine
               focuses on diagnosis, injury, pain, biomechanics, and treatment—
               helping you solve the root cause rather than just swapping shoes.
             </p>
@@ -969,7 +969,7 @@ export default function GaitAnalysisPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -990,7 +990,7 @@ export default function GaitAnalysisPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -998,7 +998,7 @@ export default function GaitAnalysisPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices to understand how
+            Visit our Midtown or Florida offices to understand how
             your stride affects your comfort, injury risk, and performance.
           </p>
 
@@ -1083,7 +1083,7 @@ export default function GaitAnalysisPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="gait-locations">
+      {/* <section className="locations-section" id="gait-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -1094,7 +1094,7 @@ export default function GaitAnalysisPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1106,9 +1106,9 @@ export default function GaitAnalysisPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1125,9 +1125,9 @@ export default function GaitAnalysisPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1137,7 +1137,7 @@ export default function GaitAnalysisPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }
