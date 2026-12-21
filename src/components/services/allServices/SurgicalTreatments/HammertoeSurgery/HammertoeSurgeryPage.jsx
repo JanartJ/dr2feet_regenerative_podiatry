@@ -248,7 +248,7 @@ export default function HammertoeSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Hammertoe Surgery</h1>
@@ -377,7 +377,7 @@ export default function HammertoeSurgeryPage() {
             <h2 className="capitalize-text">How Are Hammer Toes Treated?</h2>
 
             <p>
-              Here at Dr. 2 Feet Regenerative Podiatry in NYC Hammertoe treatment begins by
+              Here at Florida Foot Institute, Regenerative Foot and Ankle Medicine in NYC Hammertoe treatment begins by
               correcting the faulty foot mechanics that cause the hammertoe to
               develop. The emphasis is also on relieving painful symptoms
               through anti-inflammatory medications and through relieving the
@@ -459,13 +459,13 @@ export default function HammertoeSurgeryPage() {
 
           <p>
             Hammertoe Surgery can become necessary if conservative measures fail
-            to control the symptoms. Dr. 2 Feet Regenerative Podiatry’s main goal of hammer toe
+            to control the symptoms. Florida Foot Institute, Regenerative Foot and Ankle Medicine’s main goal of hammer toe
             surgery is to relieve the pain associated with the deformity and
             correct the position of the toe.
           </p>
 
           <p>
-            At our practice in Manhattan Hammertoe surgery is performed as an
+            At our practice in Florida Hammertoe surgery is performed as an
             outpatient procedure, under monitored IV anesthesia. A typical
             surgery aims to remove the hammertoe, to realign the bones that make
             up the toe, and to balance the forces so the deformity does not
@@ -534,7 +534,7 @@ export default function HammertoeSurgeryPage() {
           <h2 className="capitalize-text">Focused on a Speedy Recovery</h2>
 
           <p>
-            The surgeons at Dr. 2 Feet Regenerative Podiatry are exceptionally trained to
+            The surgeons at Florida Foot Institute, Regenerative Foot and Ankle Medicine are exceptionally trained to
             thoroughly evaluate the biomechanical nature of the hammertoe
             deformity to properly correct the condition.
           </p>
@@ -573,7 +573,7 @@ export default function HammertoeSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -598,12 +598,12 @@ export default function HammertoeSurgeryPage() {
           </span>
 
           <h2 className="capitalize-text">
-            Find Relief at Dr. 2 Feet Regenerative Podiatry
+            Find Relief at Florida Foot Institute, Regenerative Foot and Ankle Medicine
           </h2>
 
           <p>
             Led by NYC Podiatrist Dr. Miguel Cunha, our team at the Midtown and
-            Downtown Manhattan offices of Dr. 2 Feet Regenerative Podiatry is ready to evaluate
+            Florida offices of Florida Foot Institute, Regenerative Foot and Ankle Medicine is ready to evaluate
             your hammertoe deformity and build the right treatment plan.
           </p>
 
@@ -618,7 +618,7 @@ export default function HammertoeSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="hammertoe-locations">
+      {/* <section className="locations-section" id="hammertoe-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -629,7 +629,7 @@ export default function HammertoeSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -641,9 +641,9 @@ export default function HammertoeSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -660,9 +660,9 @@ export default function HammertoeSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -672,7 +672,7 @@ export default function HammertoeSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

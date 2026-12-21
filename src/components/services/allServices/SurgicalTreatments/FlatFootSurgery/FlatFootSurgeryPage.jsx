@@ -273,13 +273,13 @@ export default function FlatFootSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Flat Foot Surgery</h1>
 
             <p>
-              Reconstructive foot surgery at Dr. 2 Feet Regenerative Podiatry to restore your
+              Reconstructive foot surgery at Florida Foot Institute, Regenerative Foot and Ankle Medicine to restore your
               arch, improve weight distribution, and relieve chronic pain in
               your feet and legs.
             </p>
@@ -329,7 +329,7 @@ export default function FlatFootSurgeryPage() {
             <p>
               The arches can also collapse, or there may be chronic pain in your
               feet and legs. Flat foot surgery aims to correct this issue. At
-              Dr. 2 Feet Regenerative Podiatry in Manhattan flat foot surgery reconstructs the
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine in Florida flat foot surgery reconstructs the
               foot’s ligaments and tendons to restore the arch and provide
               support. Any bone deformities can also be addressed during this
               surgery.
@@ -456,7 +456,7 @@ export default function FlatFootSurgeryPage() {
         >
           <img
             src={IMAGES.consultation}
-            alt="Consultation with Dr. 2 Feet Regenerative Podiatry specialist"
+            alt="Consultation with Florida Foot Institute, Regenerative Foot and Ankle Medicine specialist"
           />
         </motion.div>
       </section>
@@ -511,7 +511,7 @@ export default function FlatFootSurgeryPage() {
             Depending on the severity of the condition, you may also need
             further procedures to repair tendons and/or cartilage connecting to
             your ankles, such as the Achilles heel. Before flat foot surgery
-            Manhattan patients will be walked through the specific steps that
+            Florida patients will be walked through the specific steps that
             need to be done for your particular foot condition by your doctor.
           </p>
 
@@ -644,7 +644,7 @@ export default function FlatFootSurgeryPage() {
             </p>
 
             <p>
-              During recovery from flat foot surgery Manhattan patients will
+              During recovery from flat foot surgery Florida patients will
               notice there will be better weight distribution when they walk and
               less pain. Their feet will also gain strength and flexibility, and
               they should be able to return to their various activities between
@@ -660,7 +660,7 @@ export default function FlatFootSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -681,7 +681,7 @@ export default function FlatFootSurgeryPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            YOUR CONSULTATION IN MANHATTAN
+            YOUR CONSULTATION IN FLORIDA
           </span>
 
           <h2 className="capitalize-text">
@@ -694,7 +694,7 @@ export default function FlatFootSurgeryPage() {
             impaired ability for regular daily activities. If you are interested
             in easing your pain and correcting other issues with your flat feet,
             then you will need to come in for a consultation with one of the
-            surgeons at Dr. 2 Feet Regenerative Podiatry. This will allow them to examine your
+            surgeons at Florida Foot Institute, Regenerative Foot and Ankle Medicine. This will allow them to examine your
             feet and recommend a plan of action for flat foot surgery. Don't
             hesitate to contact us via phone or email for a consultation.
           </p>
@@ -778,7 +778,7 @@ export default function FlatFootSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="flatfoot-locations">
+      {/* <section className="locations-section" id="flatfoot-locations">
         <div className="flatfoot-container">
           <motion.div
             className="locations-heading"
@@ -789,7 +789,7 @@ export default function FlatFootSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -801,9 +801,9 @@ export default function FlatFootSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -820,9 +820,9 @@ export default function FlatFootSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -832,7 +832,7 @@ export default function FlatFootSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

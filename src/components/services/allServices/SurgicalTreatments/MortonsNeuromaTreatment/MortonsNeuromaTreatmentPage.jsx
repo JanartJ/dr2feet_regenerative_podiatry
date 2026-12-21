@@ -246,14 +246,14 @@ export default function MortonsNeuromaTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Morton's Neuroma Treatment</h1>
 
             <p>
               Comprehensive conservative care and minimally invasive cryosurgery
-              at Dr. 2 Feet Regenerative Podiatry to relieve nerve pain and restore comfortable
+              at Florida Foot Institute, Regenerative Foot and Ankle Medicine to relieve nerve pain and restore comfortable
               movement.
             </p>
 
@@ -399,7 +399,7 @@ export default function MortonsNeuromaTreatmentPage() {
             </h2>
 
             <p>
-              Here at Dr. 2 Feet Regenerative Podiatry in Manhattan, Morton's Neuroma treatment
+              Here at Florida Foot Institute, Regenerative Foot and Ankle Medicine in Florida, Morton's Neuroma treatment
               begins with conservative care. Opting for surgery such as a
               Neurectomy—which involves excising the affected nerve tissue—should
               be the last resort, as removing the nerve has a 20% risk of
@@ -441,7 +441,7 @@ export default function MortonsNeuromaTreatmentPage() {
             variants={fadeUp}
           >
             <p>
-              At Dr. 2 Feet Regenerative Podiatry, instead of surgically excising the nerve to
+              At Florida Foot Institute, Regenerative Foot and Ankle Medicine, instead of surgically excising the nerve to
               treat Morton's Neuroma, NYC patients are offered a highly
               effective alternative option called <strong>Cryosurgery</strong>—a
               minimally invasive office-based procedure that requires no
@@ -642,7 +642,7 @@ export default function MortonsNeuromaTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -663,7 +663,7 @@ export default function MortonsNeuromaTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -671,7 +671,7 @@ export default function MortonsNeuromaTreatmentPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices for a thorough
+            Visit our Midtown or Florida offices for a thorough
             evaluation and a personalized treatment plan.
           </p>
 
@@ -686,7 +686,7 @@ export default function MortonsNeuromaTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="neuroma-locations">
+      {/* <section className="locations-section" id="neuroma-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -697,7 +697,7 @@ export default function MortonsNeuromaTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -709,9 +709,9 @@ export default function MortonsNeuromaTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -728,9 +728,9 @@ export default function MortonsNeuromaTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -740,7 +740,7 @@ export default function MortonsNeuromaTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

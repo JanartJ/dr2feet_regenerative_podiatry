@@ -824,7 +824,7 @@ export default function Header({ onOpenBooking }) {
             <span className="header-badge">
               <ShieldCheck size={15} />
 
-              <span>Top Rated Manhattan Podiatry Clinic</span>
+              <span>Top Rated Florida Podiatry Clinic</span>
             </span>
 
             <span className="header-hours">

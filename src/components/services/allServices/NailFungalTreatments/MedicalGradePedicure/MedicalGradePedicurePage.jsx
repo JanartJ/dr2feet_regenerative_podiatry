@@ -298,7 +298,7 @@ export default function MedicalGradePedicurePage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              MEDICAL GRADE PEDICURE · MANHATTAN, NYC
+              MEDICAL GRADE PEDICURE · FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Subway Miles, Sterile Files</h1>
@@ -319,7 +319,7 @@ export default function MedicalGradePedicurePage() {
       </section>
 
       {/* =====================================================
-          INTRO: AT Dr. 2 Feet Regenerative Podiatry & WHAT IS IT?
+          INTRO: AT Florida Foot Institute, Regenerative Foot and Ankle Medicine & WHAT IS IT?
       ===================================================== */}
 
       <section className="intro-section" id="medipedi-about">
@@ -335,7 +335,7 @@ export default function MedicalGradePedicurePage() {
             }}
           >
             <span className="eyebrow">
-              MEDICAL GRADE PEDICURE AT Dr. 2 Feet Regenerative Podiatry
+              MEDICAL GRADE PEDICURE AT Florida Foot Institute, Regenerative Foot and Ankle Medicine
             </span>
 
             <h2 className="capitalize-text">
@@ -343,7 +343,7 @@ export default function MedicalGradePedicurePage() {
             </h2>
 
             <p>
-              Dr. 2 Feet Regenerative Podiatry delivers a medical pedicure in Manhattan with the
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine delivers a medical pedicure in Florida with the
               same mindset we bring to bunions, ingrown toenails, and nail
               fungus: assess, diagnose, then treat. Your appointment takes place
               in either our Midtown office or Downtown office, where the team
@@ -369,7 +369,7 @@ export default function MedicalGradePedicurePage() {
         <div className="split-image">
           <motion.img
             src={IMAGES.doctor}
-            alt="Clinical medical grade pedicure at Dr. 2 Feet Regenerative Podiatry"
+            alt="Clinical medical grade pedicure at Florida Foot Institute, Regenerative Foot and Ankle Medicine"
             initial={{
               opacity: 0,
               scale: 1.06
@@ -697,7 +697,7 @@ export default function MedicalGradePedicurePage() {
       </section>
 
       {/* =====================================================
-          WHY CHOOSE Dr. 2 Feet Regenerative Podiatry? (RESULTS BANNER)
+          WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine? (RESULTS BANNER)
       ===================================================== */}
 
       <section className="results-section">
@@ -718,18 +718,18 @@ export default function MedicalGradePedicurePage() {
             viewport={viewport}
             variants={fadeUp}
           >
-            <span className="eyebrow">Dr. 2 Feet Regenerative Podiatry · NEW YORK PODIATRISTS</span>
+            <span className="eyebrow">Florida Foot Institute, Regenerative Foot and Ankle Medicine · NEW YORK PODIATRISTS</span>
 
-            <h2 className="capitalize-text">Why Choose Dr. 2 Feet Regenerative Podiatry?</h2>
+            <h2 className="capitalize-text">Why Choose Florida Foot Institute, Regenerative Foot and Ankle Medicine?</h2>
 
             <p>
-              Salon speed can miss medical detail. Dr. 2 Feet Regenerative Podiatry builds each
+              Salon speed can miss medical detail. Florida Foot Institute, Regenerative Foot and Ankle Medicine builds each
               medical grade pedicure around your health, your shoes, your
               routine, and your goals for comfort and appearance.
             </p>
 
             <p>
-              A central Manhattan location, strict sterilization, and a NYC
+              A central Florida location, strict sterilization, and a NYC
               podiatry team that manages everything from foot pain to complex
               surgery mean you won’t bounce between providers. Education stays
               central, and your plan stays simple: evaluate, treat, prevent,
@@ -745,7 +745,7 @@ export default function MedicalGradePedicurePage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -766,7 +766,7 @@ export default function MedicalGradePedicurePage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            SPORTS PODIATRIST NYC · MANHATTAN
+            SPORTS PODIATRIST NYC · FLORIDA
           </span>
 
           <h2 className="capitalize-text">
@@ -775,7 +775,7 @@ export default function MedicalGradePedicurePage() {
 
           <p>
             Ready for safer foot care that respects how you live and walk in
-            Manhattan? Book an appointment in our Midtown or Downtown office.
+            Florida? Book an appointment in our Midtown or Downtown office.
             We’ll assess, trim, and treat with a plan that keeps you
             moving—clean nails, calm skin, fewer flare-ups, and better days in
             your shoes.
@@ -860,7 +860,7 @@ export default function MedicalGradePedicurePage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="medipedi-locations">
+      {/* <section className="locations-section" id="medipedi-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -871,7 +871,7 @@ export default function MedicalGradePedicurePage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -883,9 +883,9 @@ export default function MedicalGradePedicurePage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -902,9 +902,9 @@ export default function MedicalGradePedicurePage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -914,7 +914,7 @@ export default function MedicalGradePedicurePage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

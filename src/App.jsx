@@ -162,9 +162,20 @@ export default function App() {
         element={<Surgical />}
       /> */}
       <Route
-        path="/conditions/"
+        path="/conditions/*"
+        exact
         element={<UnderConstruction />}
-      /> 
+      />
+      <Route
+        path="/our-practice/*"
+        exact
+        element={<UnderConstruction />}
+      />
+      <Route
+        path="/resources/*"
+        exact
+        element={<UnderConstruction />}
+      />
       </Routes>
       {/* Footer */}
       <Footer onOpenBooking={handleOpenBooking} />

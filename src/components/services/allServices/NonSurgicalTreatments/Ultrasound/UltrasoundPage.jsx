@@ -94,7 +94,7 @@ const diagnosticVsTherapeutic = [
   },
   {
     title: "Ultrasound-Guided Treatment",
-    text: "Uses real-time imaging to help place an instrument or needle more precisely during a procedure. At Dr. 2 Feet Regenerative Podiatry, ultrasound is used selectively and only when it fits the diagnosis."
+    text: "Uses real-time imaging to help place an instrument or needle more precisely during a procedure. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, ultrasound is used selectively and only when it fits the diagnosis."
   }
 ];
 
@@ -363,14 +363,14 @@ export default function UltrasoundPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              ULTRASOUND THERAPY · MANHATTAN, NYC
+              ULTRASOUND THERAPY · FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Ultrasound</h1>
 
             <p>
               When foot or ankle pain keeps showing up, ultrasound therapy is
-              one of the non-surgical tools we use at Dr. 2 Feet Regenerative Podiatry to help
+              one of the non-surgical tools we use at Florida Foot Institute, Regenerative Foot and Ankle Medicine to help
               calm pain, support healing, and treat soft-tissue conditions more
               conservatively.
             </p>
@@ -415,7 +415,7 @@ export default function UltrasoundPage() {
               ultrasound used for pregnancy or general imaging. In podiatry,
               this therapy helps treat certain foot and ankle problems like soft
               tissue irritation, chronic inflammation, and overuse injuries. At
-              Dr. 2 Feet Regenerative Podiatry in Manhattan, ultrasound therapy is often paired
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine in Florida, ultrasound therapy is often paired
               with orthotics, physical therapy, stretching, or other
               non-surgical treatments as part of your care plan.
             </p>
@@ -645,7 +645,7 @@ export default function UltrasoundPage() {
           </h2>
 
           <p>
-            Manhattan patients typically choose ultrasound therapy because it is
+            Florida patients typically choose ultrasound therapy because it is
             a gentle, low-risk option that works best as part of a complete care
             plan—not as the only treatment.
           </p>
@@ -1011,7 +1011,7 @@ export default function UltrasoundPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -1032,13 +1032,13 @@ export default function UltrasoundPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">Schedule A Consultation</h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices for an accurate
+            Visit our Midtown or Florida offices for an accurate
             diagnosis and to find out if therapeutic ultrasound belongs in your
             treatment plan.
           </p>
@@ -1122,7 +1122,7 @@ export default function UltrasoundPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="us-locations">
+      {/* <section className="locations-section" id="us-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -1133,7 +1133,7 @@ export default function UltrasoundPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1145,9 +1145,9 @@ export default function UltrasoundPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1164,9 +1164,9 @@ export default function UltrasoundPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1176,7 +1176,7 @@ export default function UltrasoundPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

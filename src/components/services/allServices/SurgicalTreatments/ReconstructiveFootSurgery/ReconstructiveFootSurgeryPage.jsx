@@ -227,7 +227,7 @@ export default function ReconstructiveFootSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Reconstructive Foot Surgery</h1>
@@ -407,7 +407,7 @@ export default function ReconstructiveFootSurgeryPage() {
           <p>
             If you have tried non-invasive treatment options and they have been
             unsuccessful, then you may need the type of reconstructive foot
-            surgery New York City’s top podiatry destination Dr. 2 Feet Regenerative Podiatry can
+            surgery New York City’s top podiatry destination Florida Foot Institute, Regenerative Foot and Ankle Medicine can
             provide. Contact us to schedule your consultation. During your
             consultation, we will examine your foot and review your medical
             history to verify your eligibility.
@@ -436,7 +436,7 @@ export default function ReconstructiveFootSurgeryPage() {
         >
           <img
             src={IMAGES.doctor}
-            alt="Consultation with Dr. 2 Feet Regenerative Podiatry specialist"
+            alt="Consultation with Florida Foot Institute, Regenerative Foot and Ankle Medicine specialist"
           />
         </motion.div>
       </section>
@@ -642,7 +642,7 @@ export default function ReconstructiveFootSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -663,7 +663,7 @@ export default function ReconstructiveFootSurgeryPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -758,7 +758,7 @@ export default function ReconstructiveFootSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="reconstructive-locations">
+      {/* <section className="locations-section" id="reconstructive-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -769,7 +769,7 @@ export default function ReconstructiveFootSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -781,9 +781,9 @@ export default function ReconstructiveFootSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -800,9 +800,9 @@ export default function ReconstructiveFootSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -812,7 +812,7 @@ export default function ReconstructiveFootSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

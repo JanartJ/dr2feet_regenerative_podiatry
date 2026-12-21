@@ -28,7 +28,7 @@ export default function TaglineSection() {
         {/* Section Header */}
         <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 60px' }}>
           <span className="section-badge">
-            <Award size={14} /> The Dr. 2 Feet Standard
+            <Award size={14} /> The Florida Foot Institute Standard
           </span>
 
           <h2 
@@ -47,7 +47,7 @@ export default function TaglineSection() {
           </h2>
 
           <p style={{ fontSize: '1.1rem', color: 'var(--text-dark-secondary)', lineHeight: 1.7 }}>
-            New York City demands precision, speed, and uncompromised stamina. At Dr. 2 Feet, 
+            New York City demands precision, speed, and uncompromised stamina. At Florida Foot Institute, 
             we combine advanced surgical artistry with cutting-edge regenerative medicine 
             so pain never slows down your stride.
           </p>
@@ -81,7 +81,7 @@ export default function TaglineSection() {
             >
               <img
                 src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=1000"
-                alt="Dr. 2 Feet Surgical Excellence"
+                alt="Florida Foot Institute Surgical Excellence"
                 style={{ width: '100%', height: '520px', objectFit: 'cover', display: 'block' }}
               />
               <div 
@@ -93,7 +93,7 @@ export default function TaglineSection() {
               />
               <div style={{ position: 'absolute', bottom: '24px', left: '24px', right: '24px', color: '#FAF8F5' }}>
                 <span style={{ color: 'var(--gold-light)', fontSize: '0.8rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase' }}>
-                  STATE-OF-THE-ART MANHATTAN FACILITY
+                  STATE-OF-THE-ART FLORIDA FACILITY
                 </span>
                 <h4 className="font-serif" style={{ fontSize: '1.5rem', marginTop: '4px' }}>
                   Precision Minimally Invasive Suite

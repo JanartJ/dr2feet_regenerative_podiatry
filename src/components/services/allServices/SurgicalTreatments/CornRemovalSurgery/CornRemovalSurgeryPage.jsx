@@ -295,13 +295,13 @@ export default function CornRemovalSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Corn Removal Surgery</h1>
 
             <p>
-              Expert surgical and preventative care at Dr. 2 Feet Regenerative Podiatry to
+              Expert surgical and preventative care at Florida Foot Institute, Regenerative Foot and Ankle Medicine to
               relieve pain, correct underlying pressure, and restore comfort in
               every step.
             </p>
@@ -511,7 +511,7 @@ export default function CornRemovalSurgeryPage() {
           <h2 className="capitalize-text">How do I prevent Corns and Calluses?</h2>
 
           <p>
-            At Dr. 2 Feet Regenerative Podiatry, our main focus is to reduce and prevent the
+            At Florida Foot Institute, Regenerative Foot and Ankle Medicine, our main focus is to reduce and prevent the
             formation of corns and calluses by alleviating the friction and
             pressure that’s causing them to form in the first place. This
             involves taking a detailed patient history which will include
@@ -524,7 +524,7 @@ export default function CornRemovalSurgeryPage() {
             Our doctors will educate you on the pros and cons of different shoe
             gear for different activities. Wearing the appropriate shoe will
             significantly reduce unnecessary pressure in areas of high risk. At
-            Dr. 2 Feet Regenerative Podiatry, our doctors make custom-molded orthotics
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine, our doctors make custom-molded orthotics
             specifically designed to support the unique structure of your feet.
             Our custom orthotics will match the precise way that you walk and
             run, cushioning, and support your feet with each step. By
@@ -602,7 +602,7 @@ export default function CornRemovalSurgeryPage() {
             hammertoe or bunion deformity, causing the overlying skin to rub
             into the shoe. When this occurs, the joint has to be repaired at the
             same time the corn is removed to help assure that the corn will not
-            reoccur. At Dr. 2 Feet Regenerative Podiatry, our New York City corn removal surgery
+            reoccur. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, our New York City corn removal surgery
             providers will treat your corns to alleviate the pain and unsightly
             appearance of your corns.
           </p>
@@ -706,7 +706,7 @@ export default function CornRemovalSurgeryPage() {
               associated with the deformity and correct the cause of the corn.
               There are many different surgical techniques to correct painful
               corns that depend on the severity of the corns. The surgeons at
-              Dr. 2 Feet Regenerative Podiatry are exceptionally trained to thoroughly evaluate
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine are exceptionally trained to thoroughly evaluate
               the biomechanical nature of the corn to properly correct the
               condition. During corn removal surgery New York City Podiatrists
               at Gotham can perform this treatment as a short outpatient
@@ -867,7 +867,7 @@ export default function CornRemovalSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -901,7 +901,7 @@ export default function CornRemovalSurgeryPage() {
             as changing shoes or wearing shoe pads, but have not been able to,
             then corn removal surgery could be your best option for correcting
             this condition. If you would like to know more about this process,
-            then you will need to book a consultation with Dr. 2 Feet Regenerative Podiatry. One
+            then you will need to book a consultation with Florida Foot Institute, Regenerative Foot and Ankle Medicine. One
             of the surgeons will examine your feet and review your medical
             history before recommending a treatment plan, so make sure to
             contact us by phone or email to set up your consultation.
@@ -986,7 +986,7 @@ export default function CornRemovalSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="corn-locations">
+      {/* <section className="locations-section" id="corn-locations">
         <div className="corn-container">
           <motion.div
             className="locations-heading"
@@ -997,7 +997,7 @@ export default function CornRemovalSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1009,9 +1009,9 @@ export default function CornRemovalSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1028,9 +1028,9 @@ export default function CornRemovalSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1040,7 +1040,7 @@ export default function CornRemovalSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

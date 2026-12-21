@@ -115,7 +115,7 @@ const faqItems = [
   {
     question: "What is the most effective treatment for Athlete’s Foot?",
     answer:
-      "Keeping your feet clean and dry and using an anti-fungal medication is the best way to effectively and efficiently treat your athlete's foot. At Dr. 2 Feet Regenerative Podiatry, we offer a variety of proven, effective athlete's foot treatments to ensure fast and lasting relief."
+      "Keeping your feet clean and dry and using an anti-fungal medication is the best way to effectively and efficiently treat your athlete's foot. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, we offer a variety of proven, effective athlete's foot treatments to ensure fast and lasting relief."
   },
   {
     question: "Can you ever fully get rid of Athlete’s Foot?",
@@ -285,7 +285,7 @@ export default function AthletesFootTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Athlete's Foot Treatment</h1>
@@ -293,7 +293,7 @@ export default function AthletesFootTreatmentPage() {
             <p>
               Athlete's foot is a fungal infection that causes dry, itchy skin
               around the soles of the feet and between the toes. Dr. Miguel
-              Cunha and the physicians at Dr. 2 Feet Regenerative Podiatry can prescribe
+              Cunha and the physicians at Florida Foot Institute, Regenerative Foot and Ankle Medicine can prescribe
               effective medication to eliminate it.
             </p>
 
@@ -760,7 +760,7 @@ export default function AthletesFootTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -781,7 +781,7 @@ export default function AthletesFootTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            WHY CHOOSE Dr. 2 Feet Regenerative Podiatry
+            WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine
           </span>
 
           <h2 className="capitalize-text">
@@ -874,7 +874,7 @@ export default function AthletesFootTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="af-locations">
+      {/* <section className="locations-section" id="af-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -885,7 +885,7 @@ export default function AthletesFootTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -897,9 +897,9 @@ export default function AthletesFootTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -916,9 +916,9 @@ export default function AthletesFootTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -928,7 +928,7 @@ export default function AthletesFootTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

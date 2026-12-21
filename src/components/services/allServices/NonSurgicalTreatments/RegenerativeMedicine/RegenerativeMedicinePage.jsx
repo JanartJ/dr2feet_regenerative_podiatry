@@ -249,7 +249,7 @@ export default function RegenerativeMedicinePage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Regenerative Medicine</h1>
@@ -257,7 +257,7 @@ export default function RegenerativeMedicinePage() {
             <p>
               Harnessing the body’s own natural healing abilities with
               Alpha-2-Macroglobulin (A2M) and Vitamin B12 injections to address
-              both inflammatory and neuropathic foot pain at Dr. 2 Feet Regenerative Podiatry.
+              both inflammatory and neuropathic foot pain at Florida Foot Institute, Regenerative Foot and Ankle Medicine.
             </p>
 
             <a href="#consultation" className="gold-button">
@@ -545,7 +545,7 @@ export default function RegenerativeMedicinePage() {
         >
           <img
             src={IMAGES.consultation}
-            alt="Vitamin B12 injection consultation at Dr. 2 Feet Regenerative Podiatry"
+            alt="Vitamin B12 injection consultation at Florida Foot Institute, Regenerative Foot and Ankle Medicine"
           />
         </motion.div>
       </section>
@@ -596,7 +596,7 @@ export default function RegenerativeMedicinePage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -617,7 +617,7 @@ export default function RegenerativeMedicinePage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -625,8 +625,8 @@ export default function RegenerativeMedicinePage() {
           </h2>
 
           <p>
-            Consult with a podiatrist at Dr. 2 Feet Regenerative Podiatry in Midtown or Downtown
-            Manhattan to determine whether A2M or Vitamin B12 injections are
+            Consult with a podiatrist at Florida Foot Institute, Regenerative Foot and Ankle Medicine in Midtown or Downtown
+            Florida to determine whether A2M or Vitamin B12 injections are
             right for your foot pain.
           </p>
 
@@ -711,7 +711,7 @@ export default function RegenerativeMedicinePage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="regen-locations">
+      {/* <section className="locations-section" id="regen-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -722,7 +722,7 @@ export default function RegenerativeMedicinePage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -734,9 +734,9 @@ export default function RegenerativeMedicinePage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -753,9 +753,9 @@ export default function RegenerativeMedicinePage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -765,7 +765,7 @@ export default function RegenerativeMedicinePage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

@@ -235,14 +235,14 @@ export default function SportsPodiatristPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Sports Podiatrist</h1>
 
             <p>
               Take care of your feet and they will take care of you. A sports
-              podiatrist at Dr. 2 Feet Regenerative Podiatry manages the wear and tear on your
+              podiatrist at Florida Foot Institute, Regenerative Foot and Ankle Medicine manages the wear and tear on your
               feet to keep athletes performing at their best.
             </p>
 
@@ -314,7 +314,7 @@ export default function SportsPodiatristPage() {
           <p>
             The anatomy of the foot is complicated and often requires extensive
             evaluation before diagnosing and treating an injury. Our
-            board-certified surgical podiatrist team in Manhattan specializes in
+            board-certified surgical podiatrist team in Florida specializes in
             returning patients to full health and preventing future injuries,
             especially:
           </p>
@@ -389,7 +389,7 @@ export default function SportsPodiatristPage() {
           <p>
             A sports podiatrist is a highly trained specialist and doctor
             familiar with sports injuries and the nuances of elite sports
-            performance. Our elite team of sports podiatrists at Dr. 2 Feet Regenerative Podiatry
+            performance. Our elite team of sports podiatrists at Florida Foot Institute, Regenerative Foot and Ankle Medicine
             are clinical professionals involved in research and solving problems
             for our athletes.
           </p>
@@ -508,7 +508,7 @@ export default function SportsPodiatristPage() {
           <p>
             Your specialist can coach you on warming up properly, injury
             prevention, and how proper gear enhances your skills and keeps you
-            healthy. If you require surgery, Dr. 2 Feet Regenerative Podiatry has one of the
+            healthy. If you require surgery, Florida Foot Institute, Regenerative Foot and Ankle Medicine has one of the
             largest combined surgical experiences in New York City.
           </p>
         </motion.div>
@@ -530,7 +530,7 @@ export default function SportsPodiatristPage() {
         >
           <img
             src={IMAGES.doctor}
-            alt="Sports podiatrist consultation at Dr. 2 Feet Regenerative Podiatry"
+            alt="Sports podiatrist consultation at Florida Foot Institute, Regenerative Foot and Ankle Medicine"
           />
         </motion.div>
       </section>
@@ -541,7 +541,7 @@ export default function SportsPodiatristPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -562,7 +562,7 @@ export default function SportsPodiatristPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -571,7 +571,7 @@ export default function SportsPodiatristPage() {
 
           <p>
             Meet with our board-certified surgical podiatrists in Midtown or
-            Downtown Manhattan for a personalized treatment and injury
+            Florida for a personalized treatment and injury
             prevention plan.
           </p>
 
@@ -586,7 +586,7 @@ export default function SportsPodiatristPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="sports-locations">
+      {/* <section className="locations-section" id="sports-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -597,7 +597,7 @@ export default function SportsPodiatristPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -609,9 +609,9 @@ export default function SportsPodiatristPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -628,9 +628,9 @@ export default function SportsPodiatristPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -640,7 +640,7 @@ export default function SportsPodiatristPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

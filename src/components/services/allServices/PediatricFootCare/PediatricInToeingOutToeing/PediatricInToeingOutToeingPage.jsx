@@ -216,7 +216,7 @@ export default function PediatricInToeingOutToeingPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">
@@ -225,7 +225,7 @@ export default function PediatricInToeingOutToeingPage() {
 
             <p>
               Reassuring pediatric evaluations, gait assessments, and tailored
-              guidance at Dr. 2 Feet Regenerative Podiatry to support your child’s healthy
+              guidance at Florida Foot Institute, Regenerative Foot and Ankle Medicine to support your child’s healthy
               development.
             </p>
 
@@ -359,7 +359,7 @@ export default function PediatricInToeingOutToeingPage() {
 
           <p>
             If you want reassurance that your child is walking normally, visit
-            Dr. 2 Feet Regenerative Podiatry and your doctor will perform a thorough physical
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine and your doctor will perform a thorough physical
             examination with gait assessment and x-rays on your child.
           </p>
 
@@ -460,7 +460,7 @@ export default function PediatricInToeingOutToeingPage() {
             live a normal, active, and healthy life without any limitations in
             activities from simple outdoor games to competitive sports. If a
             functional problem exists and your child is unable to walk or run
-            effectively, visit Dr. 2 Feet Regenerative Podiatry.
+            effectively, visit Florida Foot Institute, Regenerative Foot and Ankle Medicine.
           </p>
         </motion.div>
 
@@ -492,7 +492,7 @@ export default function PediatricInToeingOutToeingPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -513,7 +513,7 @@ export default function PediatricInToeingOutToeingPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -522,8 +522,8 @@ export default function PediatricInToeingOutToeingPage() {
 
           <p>
             For reassurance about your child’s walking pattern or if a
-            functional problem exists, visit Dr. 2 Feet Regenerative Podiatry in Midtown or
-            Downtown Manhattan for a comprehensive exam and gait assessment.
+            functional problem exists, visit Florida Foot Institute, Regenerative Foot and Ankle Medicine in Midtown or
+            Florida for a comprehensive exam and gait assessment.
           </p>
 
           <button className="gold-button" type="button">
@@ -537,7 +537,7 @@ export default function PediatricInToeingOutToeingPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="pediatric-locations">
+      {/* <section className="locations-section" id="pediatric-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -548,7 +548,7 @@ export default function PediatricInToeingOutToeingPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -560,9 +560,9 @@ export default function PediatricInToeingOutToeingPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -579,9 +579,9 @@ export default function PediatricInToeingOutToeingPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -591,7 +591,7 @@ export default function PediatricInToeingOutToeingPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

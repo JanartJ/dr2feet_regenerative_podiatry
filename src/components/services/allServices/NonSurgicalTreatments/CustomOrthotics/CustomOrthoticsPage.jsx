@@ -225,14 +225,14 @@ export default function CustomOrthoticsPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Custom Orthotics Specialist</h1>
 
             <p>
               Fix structural problems of the feet. Dr. Miguel Cunha and the
-              physicians at Dr. 2 Feet Regenerative Podiatry prescribe custom orthotics for
+              physicians at Florida Foot Institute, Regenerative Foot and Ankle Medicine prescribe custom orthotics for
               patients in Downtown, Midtown, and greater New York. Foot care is
               important—don’t delay treatment!
             </p>
@@ -418,7 +418,7 @@ export default function CustomOrthoticsPage() {
 
           <p>
             Podiatrist-prescribed foot orthotics decrease foot pain and improve
-            function. At Dr. 2 Feet Regenerative Podiatry in New York City, custom orthotics are
+            function. At Florida Foot Institute, Regenerative Foot and Ankle Medicine in New York City, custom orthotics are
             offered by Dr. Cunha to help treat foot conditions for both children
             and adults.
           </p>
@@ -450,7 +450,7 @@ export default function CustomOrthoticsPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -471,7 +471,7 @@ export default function CustomOrthoticsPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -479,8 +479,8 @@ export default function CustomOrthoticsPage() {
           </h2>
 
           <p>
-            Visit Dr. Miguel Cunha and the Dr. 2 Feet Regenerative Podiatry team in Midtown or
-            Downtown Manhattan for a comprehensive evaluation and custom
+            Visit Dr. Miguel Cunha and the Florida Foot Institute, Regenerative Foot and Ankle Medicine team in Midtown or
+            Florida for a comprehensive evaluation and custom
             prescription orthotics tailored to your feet.
           </p>
 
@@ -495,7 +495,7 @@ export default function CustomOrthoticsPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="orthotics-locations">
+      {/* <section className="locations-section" id="orthotics-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -506,7 +506,7 @@ export default function CustomOrthoticsPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -518,9 +518,9 @@ export default function CustomOrthoticsPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -537,9 +537,9 @@ export default function CustomOrthoticsPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -549,7 +549,7 @@ export default function CustomOrthoticsPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

@@ -283,13 +283,13 @@ export default function TailorsBunionSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Tailor’s Bunion Surgery</h1>
 
             <p>
-              More comfort in every step. At Dr. 2 Feet Regenerative Podiatry, we design the
+              More comfort in every step. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, we design the
               procedure to fit your foot, your symptoms, and your goals for
               getting back to your usual activities.
             </p>
@@ -546,7 +546,7 @@ export default function TailorsBunionSurgeryPage() {
           <span className="eyebrow">EVALUATION &amp; PLANNING</span>
 
           <h2 className="capitalize-text">
-            How Does Dr. 2 Feet Regenerative Podiatry Evaluate a Tailor’s Bunion?
+            How Does Florida Foot Institute, Regenerative Foot and Ankle Medicine Evaluate a Tailor’s Bunion?
           </h2>
 
           <p>
@@ -663,7 +663,7 @@ export default function TailorsBunionSurgeryPage() {
             </h2>
 
             <p>
-              Patients visit Dr. 2 Feet Regenerative Podiatry’s Downtown New York surgical
+              Patients visit Florida Foot Institute, Regenerative Foot and Ankle Medicine’s Downtown New York surgical
               center, where tailor’s bunion surgery is usually done as an
               outpatient procedure.
             </p>
@@ -866,7 +866,7 @@ export default function TailorsBunionSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -887,7 +887,7 @@ export default function TailorsBunionSurgeryPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            WHY CHOOSE Dr. 2 Feet Regenerative Podiatry?
+            WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine?
           </span>
 
           <h2 className="capitalize-text">
@@ -895,7 +895,7 @@ export default function TailorsBunionSurgeryPage() {
           </h2>
 
           <p>
-            With Midtown and Downtown Manhattan locations and an outpatient
+            With Midtown and Florida locations and an outpatient
             surgical facility in Downtown New York City, your evaluation,
             procedure, and follow-up care can all be coordinated within one
             practice. Schedule a consultation to find out if tailor’s bunion
@@ -981,7 +981,7 @@ export default function TailorsBunionSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="tailors-locations">
+      {/* <section className="locations-section" id="tailors-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -992,7 +992,7 @@ export default function TailorsBunionSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -1004,9 +1004,9 @@ export default function TailorsBunionSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1023,9 +1023,9 @@ export default function TailorsBunionSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1035,7 +1035,7 @@ export default function TailorsBunionSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

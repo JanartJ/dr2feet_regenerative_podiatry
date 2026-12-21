@@ -6,7 +6,7 @@ import confetti from 'canvas-confetti';
 export default function AppointmentModal({ isOpen, onClose }) {
   const [step, setStep] = useState(1);
   const [formData, setFormData] = useState({
-    location: 'Downtown Manhattan (Wall St)',
+    location: 'Florida (Wall St)',
     service: 'Minimally Invasive Bunion Surgery',
     date: '',
     time: '10:00 AM',
@@ -120,16 +120,16 @@ export default function AppointmentModal({ isOpen, onClose }) {
         {step === 1 && (
           <div>
             <h3 className="font-serif" style={{ fontSize: '1.9rem', marginBottom: '6px' }}>
-              Select Manhattan Surgery Office
+              Select Florida Surgery Office
             </h3>
             <p style={{ color: '#A0A5B0', fontSize: '0.92rem', marginBottom: '24px' }}>
-              Choose your preferred Dr. 2 Feet location for your consultation.
+              Choose your preferred Florida Foot Institute location for your consultation.
             </p>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '32px' }}>
               {[
-                { name: 'Downtown Manhattan (Wall St)', address: '111 Broadway, Suite 1302', phone: '(212) 404-2800' },
-                { name: 'Midtown Manhattan (Fifth Ave)', address: '501 Fifth Avenue, Suite 1002', phone: '(212) 203-2000' }
+                { name: 'Florida (Wall St)', address: '111 Broadway, Suite 1302', phone: '(212) 404-2800' },
+                { name: 'Florida (Fifth Ave)', address: '501 Fifth Avenue, Suite 1002', phone: '(212) 203-2000' }
               ].map((loc, lIdx) => (
                 <button
                   key={lIdx}

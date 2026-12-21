@@ -269,7 +269,7 @@ export default function LapiplastyPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Lapiplasty</h1>
@@ -277,7 +277,7 @@ export default function LapiplastyPage() {
             <p>
               A superior solution for bunions. If shoe inserts, bunion splints,
               and cortisone shots haven't solved the root cause, Lapiplasty 3D
-              Bunion Correction at Dr. 2 Feet Regenerative Podiatry offers a permanent way
+              Bunion Correction at Florida Foot Institute, Regenerative Foot and Ankle Medicine offers a permanent way
               forward.
             </p>
 
@@ -290,7 +290,7 @@ export default function LapiplastyPage() {
       </section>
 
       {/* =====================================================
-          INTRO: LAPIPLASTY 3D AT Dr. 2 Feet Regenerative Podiatry
+          INTRO: LAPIPLASTY 3D AT Florida Foot Institute, Regenerative Foot and Ankle Medicine
       ===================================================== */}
 
       <section className="intro-section" id="lapiplasty-about">
@@ -308,7 +308,7 @@ export default function LapiplastyPage() {
             <span className="eyebrow">A SUPERIOR SOLUTION FOR BUNIONS</span>
 
             <h2 className="capitalize-text">
-              Lapiplasty 3D Bunion Correction at Dr. 2 Feet Regenerative Podiatry
+              Lapiplasty 3D Bunion Correction at Florida Foot Institute, Regenerative Foot and Ankle Medicine
             </h2>
 
             <p>
@@ -320,7 +320,7 @@ export default function LapiplastyPage() {
             <p>
               Lapiplasty 3D is a truly revolutionary new way to correct bunion
               issues at the root for comprehensive, long-term results. The
-              skilled podiatrists at Dr. 2 Feet Regenerative Podiatry in New York City are ready
+              skilled podiatrists at Florida Foot Institute, Regenerative Foot and Ankle Medicine in New York City are ready
               to guide you through every step of the lapiplasty process.
             </p>
 
@@ -747,7 +747,7 @@ export default function LapiplastyPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -768,7 +768,7 @@ export default function LapiplastyPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -860,7 +860,7 @@ export default function LapiplastyPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="lapiplasty-locations">
+      {/* <section className="locations-section" id="lapiplasty-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -871,7 +871,7 @@ export default function LapiplastyPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -883,9 +883,9 @@ export default function LapiplastyPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -902,9 +902,9 @@ export default function LapiplastyPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -914,7 +914,7 @@ export default function LapiplastyPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

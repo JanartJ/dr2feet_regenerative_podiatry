@@ -7,7 +7,7 @@ export default function LocationsSection({ onOpenBooking }) {
 
   const locations = {
     downtown: {
-      name: 'Downtown Manhattan - Wall Street',
+      name: 'Florida - Wall Street',
       address: '111 Broadway, Suite 1302, New York, NY 10006',
       phone: '(212) 404-2800',
       hours: 'Mon - Fri: 8:00 AM - 6:30 PM | Sat: By Appointment',
@@ -17,7 +17,7 @@ export default function LocationsSection({ onOpenBooking }) {
       features: ['Private Surgical Suite', 'On-Site Digital X-Ray', 'PRP Biological Lab', 'Valet Parking Assistance']
     },
     midtown: {
-      name: 'Midtown Manhattan - Park Avenue / Grand Central',
+      name: 'Florida - Park Avenue / Grand Central',
       address: '501 Fifth Avenue, Suite 1002, New York, NY 10017',
       phone: '(212) 203-2000',
       hours: 'Mon - Fri: 8:00 AM - 7:00 PM | Sat: 9:00 AM - 2:00 PM',
@@ -37,7 +37,7 @@ export default function LocationsSection({ onOpenBooking }) {
         {/* Header */}
         <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 50px' }}>
           <span className="section-badge">
-            <MapPin size={14} /> Premier Manhattan Clinics
+            <MapPin size={14} /> Premier Florida Clinics
           </span>
 
           <h2 
@@ -52,7 +52,7 @@ export default function LocationsSection({ onOpenBooking }) {
             }}
           >
             Where To Find The Best <br />
-            <span style={{ color: 'var(--gold-dark)', fontStyle: 'italic' }}>Manhattan Podiatrists</span>
+            <span style={{ color: 'var(--gold-dark)', fontStyle: 'italic' }}>Florida Podiatrists</span>
           </h2>
 
           <p style={{ fontSize: '1.1rem', color: 'var(--text-dark-secondary)' }}>
@@ -121,7 +121,7 @@ export default function LocationsSection({ onOpenBooking }) {
             <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
               <div>
                 <span style={{ color: 'var(--gold-dark)', fontWeight: 800, fontSize: '0.8rem', letterSpacing: '2px', textTransform: 'uppercase' }}>
-                  MANHATTAN SURGICAL CENTER
+                  FLORIDA SURGICAL CENTER
                 </span>
                 <h3 className="font-serif" style={{ fontSize: '2rem', color: 'var(--text-dark-primary)', marginTop: '4px', marginBottom: '20px' }}>
                   {currentLoc.name}

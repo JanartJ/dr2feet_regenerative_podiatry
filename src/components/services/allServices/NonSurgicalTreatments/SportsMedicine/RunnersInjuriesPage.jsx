@@ -92,7 +92,7 @@ const faqItems = [
   {
     question: "How much does it cost to treat runners’ injuries?",
     answer:
-      "Depending on the severity of your injury, the location, and the type of treatment needed, the cost will change from person to person. Most medical injuries are covered at least in part if not in full by your insurance provider. However, if you do not have insurance or may struggle with your deductible, there are payment plans or financing available. Make sure to ask about these options during your consultation at Dr. 2 Feet Regenerative Podiatry."
+      "Depending on the severity of your injury, the location, and the type of treatment needed, the cost will change from person to person. Most medical injuries are covered at least in part if not in full by your insurance provider. However, if you do not have insurance or may struggle with your deductible, there are payment plans or financing available. Make sure to ask about these options during your consultation at Florida Foot Institute, Regenerative Foot and Ankle Medicine."
   }
 ];
 
@@ -243,13 +243,13 @@ export default function RunnersInjuriesPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Runners’ Injuries</h1>
 
             <p>
-              Accurate diagnosis and tailored treatment at Dr. 2 Feet Regenerative Podiatry to
+              Accurate diagnosis and tailored treatment at Florida Foot Institute, Regenerative Foot and Ankle Medicine to
               heal running-related injuries, prevent future setbacks, and keep
               you moving comfortably.
             </p>
@@ -323,7 +323,7 @@ export default function RunnersInjuriesPage() {
             <h2 className="capitalize-text">Types of Runners’ Injuries</h2>
 
             <p>
-              Dr. 2 Feet Regenerative Podiatry can diagnose and treat all of the following
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine can diagnose and treat all of the following
               running-related medical conditions:
             </p>
           </motion.div>
@@ -460,7 +460,7 @@ export default function RunnersInjuriesPage() {
           </p>
 
           <p>
-            Whatever treatment plan your doctor at Dr. 2 Feet Regenerative Podiatry curates for
+            Whatever treatment plan your doctor at Florida Foot Institute, Regenerative Foot and Ankle Medicine curates for
             you, it is designed to carefully restore function to whatever
             ailment you have. This means that the timeline will usually take
             from a few weeks to several months. It’s important to be patient
@@ -490,7 +490,7 @@ export default function RunnersInjuriesPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -511,7 +511,7 @@ export default function RunnersInjuriesPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -605,7 +605,7 @@ export default function RunnersInjuriesPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="runners-locations">
+      {/* <section className="locations-section" id="runners-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -616,7 +616,7 @@ export default function RunnersInjuriesPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -628,9 +628,9 @@ export default function RunnersInjuriesPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -647,9 +647,9 @@ export default function RunnersInjuriesPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -659,7 +659,7 @@ export default function RunnersInjuriesPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

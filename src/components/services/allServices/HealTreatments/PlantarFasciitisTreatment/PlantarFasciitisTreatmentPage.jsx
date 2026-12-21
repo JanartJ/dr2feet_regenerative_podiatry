@@ -320,7 +320,7 @@ export default function PlantarFasciitisTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Plantar Fasciitis Treatment</h1>
@@ -328,8 +328,8 @@ export default function PlantarFasciitisTreatmentPage() {
             <p>
               Pain in the arch and heel is very common, affecting nearly 2
               million Americans each year. Miguel Cunha, DPM, and the physicians
-              at Dr. 2 Feet Regenerative Podiatry treat patients across Downtown, Midtown, and
-              greater Manhattan.
+              at Florida Foot Institute, Regenerative Foot and Ankle Medicine treat patients across Downtown, Midtown, and
+              greater Florida.
             </p>
 
             <a href="#consultation" className="gold-button">
@@ -375,7 +375,7 @@ export default function PlantarFasciitisTreatmentPage() {
             <p>
               Given the multitude of potential causes, individuals experiencing
               symptoms of Plantar Fasciitis in New York City are encouraged to
-              reach out to Dr. 2 Feet Regenerative Podiatry. Through a thorough evaluation,
+              reach out to Florida Foot Institute, Regenerative Foot and Ankle Medicine. Through a thorough evaluation,
               accurate diagnosis, and tailored treatment, we aim to address the
               root cause of your discomfort and provide you with optimal care.
             </p>
@@ -641,7 +641,7 @@ export default function PlantarFasciitisTreatmentPage() {
             <p>
               Many individuals experiencing heel pain find relief through
               conservative, non-surgical treatments, which are often effective
-              in promoting recovery. At Dr. 2 Feet Regenerative Podiatry, we employ a variety of
+              in promoting recovery. At Florida Foot Institute, Regenerative Foot and Ankle Medicine, we employ a variety of
               techniques to address heel pain, including:
             </p>
           </motion.div>
@@ -695,9 +695,9 @@ export default function PlantarFasciitisTreatmentPage() {
             </h2>
 
             <p>
-              Dr. 2 Feet Regenerative Podiatry offers the latest minimally invasive surgical
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine offers the latest minimally invasive surgical
               treatments, and strives to provide the best plantar fasciitis
-              treatments Manhattan has to offer.
+              treatments Florida has to offer.
             </p>
           </motion.div>
 
@@ -843,7 +843,7 @@ export default function PlantarFasciitisTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -864,7 +864,7 @@ export default function PlantarFasciitisTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -872,8 +872,8 @@ export default function PlantarFasciitisTreatmentPage() {
           </h2>
 
           <p>
-            Meet with Miguel Cunha, DPM, and the physicians at Dr. 2 Feet Regenerative Podiatry
-            in Midtown or Downtown Manhattan for a thorough evaluation and
+            Meet with Miguel Cunha, DPM, and the physicians at Florida Foot Institute, Regenerative Foot and Ankle Medicine
+            in Midtown or Florida for a thorough evaluation and
             tailored heel pain treatment plan.
           </p>
 
@@ -956,7 +956,7 @@ export default function PlantarFasciitisTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="pf-locations">
+      {/* <section className="locations-section" id="pf-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -967,7 +967,7 @@ export default function PlantarFasciitisTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -979,9 +979,9 @@ export default function PlantarFasciitisTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -998,9 +998,9 @@ export default function PlantarFasciitisTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -1010,7 +1010,7 @@ export default function PlantarFasciitisTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

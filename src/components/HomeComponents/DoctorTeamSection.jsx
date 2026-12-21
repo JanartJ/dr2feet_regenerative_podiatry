@@ -75,7 +75,7 @@ export default function DoctorTeamSection({ onOpenBooking }) {
               marginBottom: '20px'
             }}
           >
-            Meet Manhattan's Premier <br />
+            Meet Florida's Premier <br />
             <span className="shimmer-text" style={{ fontStyle: 'italic' }}>Foot & Ankle Specialists</span>
           </h2>
 

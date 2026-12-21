@@ -209,13 +209,13 @@ export default function HeelSpurTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Heel Spur Treatment</h1>
 
             <p>
-              Manhattan Podiatrist Dr. Miguel Cunha and his team at Gotham
+              Florida Podiatrist Dr. Miguel Cunha and his team at Gotham
               Footcare strive to provide the best heel spur treatments NYC has
               to offer by targeting the root cause of your heel pain.
             </p>
@@ -309,7 +309,7 @@ export default function HeelSpurTreatmentPage() {
             <p>
               To treat heel spur pain, you must treat the origin of the problem,
               which is either Achilles tendonitis or plantar fasciitis.
-              Manhattan Podiatrist Dr. Miguel Cunha and his team focus on
+              Florida Podiatrist Dr. Miguel Cunha and his team focus on
               relieving the underlying soft tissue tension for lasting relief.
             </p>
           </motion.div>
@@ -349,7 +349,7 @@ export default function HeelSpurTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -370,7 +370,7 @@ export default function HeelSpurTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -378,8 +378,8 @@ export default function HeelSpurTreatmentPage() {
           </h2>
 
           <p>
-            Meet with Dr. Miguel Cunha and the Dr. 2 Feet Regenerative Podiatry team in Midtown
-            or Downtown Manhattan to diagnose the root cause of your heel pain
+            Meet with Dr. Miguel Cunha and the Florida Foot Institute, Regenerative Foot and Ankle Medicine team in Midtown
+            or Florida to diagnose the root cause of your heel pain
             and build a personalized treatment plan.
           </p>
 
@@ -394,7 +394,7 @@ export default function HeelSpurTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="heelspur-locations">
+      {/* <section className="locations-section" id="heelspur-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -405,7 +405,7 @@ export default function HeelSpurTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -417,9 +417,9 @@ export default function HeelSpurTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -436,9 +436,9 @@ export default function HeelSpurTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -448,7 +448,7 @@ export default function HeelSpurTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

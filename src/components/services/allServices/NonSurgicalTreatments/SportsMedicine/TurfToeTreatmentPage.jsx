@@ -214,14 +214,14 @@ export default function TurfToeTreatmentPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Turf Toe Treatment</h1>
 
             <p>
               Comprehensive physical and radiographic evaluation, targeted
-              immobilization, and sports rehabilitation at Dr. 2 Feet Regenerative Podiatry to
+              immobilization, and sports rehabilitation at Florida Foot Institute, Regenerative Foot and Ankle Medicine to
               heal great toe joint sprains safely.
             </p>
 
@@ -351,7 +351,7 @@ export default function TurfToeTreatmentPage() {
         >
           <img
             src={IMAGES.recovery}
-            alt="Turf Toe evaluation and treatment at Dr. 2 Feet Regenerative Podiatry"
+            alt="Turf Toe evaluation and treatment at Florida Foot Institute, Regenerative Foot and Ankle Medicine"
           />
         </motion.div>
 
@@ -367,7 +367,7 @@ export default function TurfToeTreatmentPage() {
           <h2 className="capitalize-text">How to Treat Turf Toe?</h2>
 
           <p>
-            At Dr. 2 Feet Regenerative Podiatry, your New York City Turf Toe treatment provider
+            At Florida Foot Institute, Regenerative Foot and Ankle Medicine, your New York City Turf Toe treatment provider
             will perform a thorough physical and radiographic evaluation of the
             great toe joint to rule out both soft tissue and osseous injury.
             This injury can range from a mild sprain to a ruptured ligament,
@@ -403,7 +403,7 @@ export default function TurfToeTreatmentPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -424,7 +424,7 @@ export default function TurfToeTreatmentPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -432,7 +432,7 @@ export default function TurfToeTreatmentPage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices for a thorough
+            Visit our Midtown or Florida offices for a thorough
             physical and radiographic evaluation and a personalized recovery
             plan.
           </p>
@@ -448,7 +448,7 @@ export default function TurfToeTreatmentPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="turftoe-locations">
+      {/* <section className="locations-section" id="turftoe-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -459,7 +459,7 @@ export default function TurfToeTreatmentPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -471,9 +471,9 @@ export default function TurfToeTreatmentPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -490,9 +490,9 @@ export default function TurfToeTreatmentPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -502,7 +502,7 @@ export default function TurfToeTreatmentPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

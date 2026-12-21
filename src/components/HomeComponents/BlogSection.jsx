@@ -16,7 +16,7 @@ export default function BlogSection() {
       excerpt: 'Stiletto compression can cause nerve thickening known as Morton’s Neuroma. Learn about non-surgical stem cell fat pads and micro-decompression.',
       content: `High heels force 90% of body weight onto the delicate metatarsal heads under the ball of your foot. Over time, constant micro-friction compresses digital nerves, resulting in sharp burning pain and numbness.
       
-      At Dr. 2 Feet, we offer two revolutionary high heel relief procedures:
+      At Florida Foot Institute, we offer two revolutionary high heel relief procedures:
       1. High-Heel Cushion Fat Pad Restoration: Injectable biological matrix rebuilds natural cushioning beneath metatarsal heads.
       2. Micro-Incision Neuroma Release: A 2-minute outpatient procedure performed under local numbing that releases nerve tension without permanent numbness.`
     },
@@ -66,12 +66,12 @@ export default function BlogSection() {
               marginBottom: '20px'
             }}
           >
-            Dr. 2 Feet <br />
+            Florida Foot Institute <br />
             <span className="shimmer-text" style={{ fontStyle: 'italic' }}>Podiatry Blog & Journal</span>
           </h2>
 
           <p style={{ fontSize: '1.1rem', color: '#A0A5B0' }}>
-            What’s up with your feet? Explore expert surgical articles and wellness advice from our Manhattan doctors.
+            What’s up with your feet? Explore expert surgical articles and wellness advice from our Florida doctors.
           </p>
         </div>
 

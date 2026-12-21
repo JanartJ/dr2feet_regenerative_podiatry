@@ -124,7 +124,7 @@ const faqItems = [
   {
     question: "How do I know if I need cryosurgery?",
     answer:
-      "At Dr. 2 Feet Regenerative Podiatry, conservative care is always recommended to treat neuromas. Conservative options include wearing shoes with a wide toe box and thick sole, custom molded orthotics with neuroma-specific padding, padding and taping, routine icing with a frozen bottle of water, anti-inflammatory medications, and cortisone injections and/or physical therapy modalities such as electrical stimulation, ultrasound, and hydrotherapy. Cryosurgery is recommended if you have attempted all of these conservative options and continue to experience pain and discomfort.",
+      "At Florida Foot Institute, Regenerative Foot and Ankle Medicine, conservative care is always recommended to treat neuromas. Conservative options include wearing shoes with a wide toe box and thick sole, custom molded orthotics with neuroma-specific padding, padding and taping, routine icing with a frozen bottle of water, anti-inflammatory medications, and cortisone injections and/or physical therapy modalities such as electrical stimulation, ultrasound, and hydrotherapy. Cryosurgery is recommended if you have attempted all of these conservative options and continue to experience pain and discomfort.",
     list: conservativeOptions
   },
   {
@@ -284,13 +284,13 @@ export default function CryosurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Cryosurgery</h1>
 
             <p>
-              A minimally invasive outpatient procedure at Dr. 2 Feet Regenerative Podiatry to
+              A minimally invasive outpatient procedure at Florida Foot Institute, Regenerative Foot and Ankle Medicine to
               treat Morton’s Neuroma, relieve nerve pain, and help you return to
               your daily activities quickly.
             </p>
@@ -327,7 +327,7 @@ export default function CryosurgeryPage() {
 
             <p>
               Cryosurgery is a minimally invasive outpatient procedure performed
-              at Dr. 2 Feet Regenerative Podiatry under local anesthesia.
+              at Florida Foot Institute, Regenerative Foot and Ankle Medicine under local anesthesia.
             </p>
 
             <p>
@@ -343,7 +343,7 @@ export default function CryosurgeryPage() {
               This procedure helps prevent future irritation and inflammation
               associated with Morton’s neuroma and allows you to return to your
               preoperative activities free of pain. While your treatment time can
-              vary, at Dr. 2 Feet Regenerative Podiatry in NYC Cryosurgery only takes
+              vary, at Florida Foot Institute, Regenerative Foot and Ankle Medicine in NYC Cryosurgery only takes
               approximately 15 minutes to treat one target area. This time may
               go longer if there are multiple areas to be treated.
             </p>
@@ -520,7 +520,7 @@ export default function CryosurgeryPage() {
 
           <p>
             To fully establish your eligibility for Cryosurgery New York City
-            patients will need to contact Dr. 2 Feet Regenerative Podiatry for a consultation. A
+            patients will need to contact Florida Foot Institute, Regenerative Foot and Ankle Medicine for a consultation. A
             trained medical professional will examine you and create a treatment
             plan based on cryosurgery to address your medical needs.
           </p>
@@ -548,7 +548,7 @@ export default function CryosurgeryPage() {
         >
           <img
             src={IMAGES.consultation}
-            alt="Patient consultation at Dr. 2 Feet Regenerative Podiatry"
+            alt="Patient consultation at Florida Foot Institute, Regenerative Foot and Ankle Medicine"
           />
         </motion.div>
       </section>
@@ -731,7 +731,7 @@ export default function CryosurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -759,7 +759,7 @@ export default function CryosurgeryPage() {
 
           <p>
             You can call or email anytime to book your consultation with one of
-            the specialists at Dr. 2 Feet Regenerative Podiatry in New York City.
+            the specialists at Florida Foot Institute, Regenerative Foot and Ankle Medicine in New York City.
           </p>
 
           <button className="gold-button" type="button">
@@ -851,7 +851,7 @@ export default function CryosurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="cryo-locations">
+      {/* <section className="locations-section" id="cryo-locations">
         <div className="cryo-container">
           <motion.div
             className="locations-heading"
@@ -862,7 +862,7 @@ export default function CryosurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -874,9 +874,9 @@ export default function CryosurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -893,9 +893,9 @@ export default function CryosurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -905,7 +905,7 @@ export default function CryosurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

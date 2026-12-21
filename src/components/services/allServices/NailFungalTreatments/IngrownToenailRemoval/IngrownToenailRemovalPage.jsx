@@ -242,13 +242,13 @@ export default function IngrownToenailRemovalPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Ingrown Toenail Removal</h1>
 
             <p>
-              Fast, effective in-office treatment at Dr. 2 Feet Regenerative Podiatry to relieve
+              Fast, effective in-office treatment at Florida Foot Institute, Regenerative Foot and Ankle Medicine to relieve
               pain, treat infection, and help prevent recurring ingrown
               toenails.
             </p>
@@ -416,7 +416,7 @@ export default function IngrownToenailRemovalPage() {
 
           <p>
             To find out if you need ingrown toenail removal, New York City
-            patients are encouraged to contact Dr. 2 Feet Regenerative Podiatry and schedule a
+            patients are encouraged to contact Florida Foot Institute, Regenerative Foot and Ankle Medicine and schedule a
             consultation. The doctors will examine you to verify your
             eligibility and get started on your treatment plan.
           </p>
@@ -473,7 +473,7 @@ export default function IngrownToenailRemovalPage() {
               the toe (in some cases, a patient experiencing anxiety may choose
               to receive light sedation). The entire procedure should take less
               than 15 minutes to perform, though this can vary depending on if
-              there are multiple ingrown toenails present. At Dr. 2 Feet Regenerative Podiatry in
+              there are multiple ingrown toenails present. At Florida Foot Institute, Regenerative Foot and Ankle Medicine in
               New York City, removal involves removing part of the nail,
               recutting the toenail into a straight edge, and treating the nail
               bed underneath.
@@ -634,7 +634,7 @@ export default function IngrownToenailRemovalPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -655,7 +655,7 @@ export default function IngrownToenailRemovalPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -666,7 +666,7 @@ export default function IngrownToenailRemovalPage() {
             While not all ingrown toenails need medical attention, if you have
             an infection, a recurring ingrown toenail, or a medical condition
             such as diabetes, you may need surgery for ingrown toenail removal.
-            Contact Dr. 2 Feet Regenerative Podiatry in New York City today to recommend an
+            Contact Florida Foot Institute, Regenerative Foot and Ankle Medicine in New York City today to recommend an
             optimal treatment plan for you.
           </p>
 
@@ -749,7 +749,7 @@ export default function IngrownToenailRemovalPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="ingrown-locations">
+      {/* <section className="locations-section" id="ingrown-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -760,7 +760,7 @@ export default function IngrownToenailRemovalPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -772,9 +772,9 @@ export default function IngrownToenailRemovalPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -791,9 +791,9 @@ export default function IngrownToenailRemovalPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -803,7 +803,7 @@ export default function IngrownToenailRemovalPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

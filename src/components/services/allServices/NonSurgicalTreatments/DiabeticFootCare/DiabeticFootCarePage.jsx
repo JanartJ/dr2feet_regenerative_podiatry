@@ -283,14 +283,14 @@ export default function DiabeticFootCarePage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Diabetic Foot Care</h1>
 
             <p>
               Preventive check-ups, circulation and sensation testing, and
-              specialized care at Dr. 2 Feet Regenerative Podiatry to protect your feet and
+              specialized care at Florida Foot Institute, Regenerative Foot and Ankle Medicine to protect your feet and
               prevent diabetes-related complications.
             </p>
 
@@ -434,10 +434,10 @@ export default function DiabeticFootCarePage() {
 
           <p>
             In rare instances such as severe infections or compromised blood
-            flow threatening limb viability, our podiatrists at Dr. 2 Feet Regenerative Podiatry
+            flow threatening limb viability, our podiatrists at Florida Foot Institute, Regenerative Foot and Ankle Medicine
             may recommend salvage surgery to preserve the limb by restoring
             circulation or preventing infection spread. During your appointment
-            at our Midtown or Downtown Manhattan clinics, your surgeon performs
+            at our Midtown or Florida clinics, your surgeon performs
             comprehensive tests to evaluate circulation and sensation for early
             detection.
           </p>
@@ -682,7 +682,7 @@ export default function DiabeticFootCarePage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -703,7 +703,7 @@ export default function DiabeticFootCarePage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -711,7 +711,7 @@ export default function DiabeticFootCarePage() {
           </h2>
 
           <p>
-            Visit our Midtown or Downtown Manhattan offices for comprehensive
+            Visit our Midtown or Florida offices for comprehensive
             circulation and sensation testing and a proactive diabetic foot care
             plan.
           </p>
@@ -795,7 +795,7 @@ export default function DiabeticFootCarePage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="diabetic-locations">
+      {/* <section className="locations-section" id="diabetic-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -806,7 +806,7 @@ export default function DiabeticFootCarePage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -818,9 +818,9 @@ export default function DiabeticFootCarePage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -837,9 +837,9 @@ export default function DiabeticFootCarePage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -849,7 +849,7 @@ export default function DiabeticFootCarePage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

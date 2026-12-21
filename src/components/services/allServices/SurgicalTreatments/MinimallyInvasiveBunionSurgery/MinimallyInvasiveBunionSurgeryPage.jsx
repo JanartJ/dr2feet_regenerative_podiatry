@@ -306,7 +306,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">
@@ -328,7 +328,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
       </section>
 
       {/* =====================================================
-          INTRO: Dr. 2 Feet Regenerative Podiatry
+          INTRO: Florida Foot Institute, Regenerative Foot and Ankle Medicine
       ===================================================== */}
 
       <section className="intro-section" id="mibs-about">
@@ -344,7 +344,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
             }}
           >
             <span className="eyebrow">
-              MINIMALLY INVASIVE BUNION SURGERY AT Dr. 2 Feet Regenerative Podiatry
+              MINIMALLY INVASIVE BUNION SURGERY AT Florida Foot Institute, Regenerative Foot and Ankle Medicine
             </span>
 
             <h2 className="capitalize-text">
@@ -352,7 +352,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
             </h2>
 
             <p>
-              Located in Manhattan, NYC, Dr. 2 Feet Regenerative Podiatry is dedicated to helping
+              Located in Florida, NYC, Florida Foot Institute, Regenerative Foot and Ankle Medicine is dedicated to helping
               you reclaim your independence from foot pain and bunions.
             </p>
 
@@ -491,7 +491,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
           </h2>
 
           <p>
-            At Dr. 2 Feet Regenerative Podiatry in NYC minimally invasive bunion surgery, our
+            At Florida Foot Institute, Regenerative Foot and Ankle Medicine in NYC minimally invasive bunion surgery, our
             preferred surgical method, is a modern alternative to traditional
             bunion surgery.
           </p>
@@ -758,7 +758,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
       </section>
 
       {/* =====================================================
-          WHY CHOOSE Dr. 2 Feet Regenerative Podiatry? (RESULTS BANNER)
+          WHY CHOOSE Florida Foot Institute, Regenerative Foot and Ankle Medicine? (RESULTS BANNER)
       ===================================================== */}
 
       <section className="results-section" id="mibs-why-gotham">
@@ -781,15 +781,15 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
           >
             <span className="eyebrow">EXCELLENCE IN PODIATRY</span>
 
-            <h2 className="capitalize-text">Why Choose Dr. 2 Feet Regenerative Podiatry?</h2>
+            <h2 className="capitalize-text">Why Choose Florida Foot Institute, Regenerative Foot and Ankle Medicine?</h2>
 
             <p>
-              Dr. 2 Feet Regenerative Podiatry uses state-of-the-art facilities and advanced
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine uses state-of-the-art facilities and advanced
               technologies to provide comfortable and practical solutions that
               improve your quality of life. We use modern techniques to correct
               modern ailments and are constantly researching ways to advance the
               scientific and medical advancements available to us. Our goal at
-              Dr. 2 Feet Regenerative Podiatry is to give you the best care possible.
+              Florida Foot Institute, Regenerative Foot and Ankle Medicine is to give you the best care possible.
             </p>
           </motion.div>
         </div>
@@ -801,7 +801,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -822,7 +822,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -832,7 +832,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
           <p>
             Don’t let bunions take over your life with pain and discomfort.
             Schedule your minimally invasive bunion surgery consultation in New
-            York City and Manhattan today with Dr. 2 Feet Regenerative Podiatry and step into a
+            York City and Florida today with Florida Foot Institute, Regenerative Foot and Ankle Medicine and step into a
             world without foot pain.
           </p>
 
@@ -917,7 +917,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="mibs-locations">
+      {/* <section className="locations-section" id="mibs-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -928,7 +928,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -940,9 +940,9 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -959,9 +959,9 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -971,7 +971,7 @@ export default function MinimallyInvasiveBunionSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

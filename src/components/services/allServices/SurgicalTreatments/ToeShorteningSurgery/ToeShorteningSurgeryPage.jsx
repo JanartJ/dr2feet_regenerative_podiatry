@@ -270,13 +270,13 @@ export default function ToeShorteningSurgeryPage() {
             }}
           >
             <span className="eyebrow eyebrow-light">
-              IN MIDTOWN AND DOWNTOWN MANHATTAN, NYC
+              IN MIDTOWN AND DOWNTOWN FLORIDA, NYC
             </span>
 
             <h1 className="capitalize-text">Toe Shortening Surgery</h1>
 
             <p>
-              A minimally invasive outpatient procedure at Dr. 2 Feet Regenerative Podiatry to
+              A minimally invasive outpatient procedure at Florida Foot Institute, Regenerative Foot and Ankle Medicine to
               reduce pain, improve footwear comfort, and restore balanced toe
               proportions.
             </p>
@@ -319,7 +319,7 @@ export default function ToeShorteningSurgeryPage() {
             </p>
 
             <p>
-              Fortunately, for patients at Dr. 2 Feet Regenerative Podiatry in New York City toe
+              Fortunately, for patients at Florida Foot Institute, Regenerative Foot and Ankle Medicine in New York City toe
               shortening surgery is available. This is a minimally invasive
               procedure during which the longest toe is shortened so that it
               doesn’t stick out and shoes can be comfortably worn again.
@@ -421,7 +421,7 @@ export default function ToeShorteningSurgeryPage() {
           <p>
             If you are interested in toe shortening surgery, New York City
             patients will need to call or email to set up an appointment with
-            Dr. 2 Feet Regenerative Podiatry. Our expert doctors will examine your toes and
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine. Our expert doctors will examine your toes and
             review your medical history. As long as you are in reasonably good
             health, you should be a good candidate for this procedure.
           </p>
@@ -449,7 +449,7 @@ export default function ToeShorteningSurgeryPage() {
         >
           <img
             src={IMAGES.doctor}
-            alt="Consultation with Dr. 2 Feet Regenerative Podiatry specialist"
+            alt="Consultation with Florida Foot Institute, Regenerative Foot and Ankle Medicine specialist"
           />
         </motion.div>
       </section>
@@ -631,7 +631,7 @@ export default function ToeShorteningSurgeryPage() {
 
       <section className="consultation-section" id="consultation">
         <div className="consultation-bg">
-          <img src={IMAGES.facility} alt="Dr. 2 Feet Regenerative Podiatry clinic" />
+          <img src={IMAGES.facility} alt="Florida Foot Institute, Regenerative Foot and Ankle Medicine clinic" />
         </div>
 
         <div className="consultation-overlay" />
@@ -652,7 +652,7 @@ export default function ToeShorteningSurgeryPage() {
           }}
         >
           <span className="eyebrow eyebrow-light">
-            Dr. 2 Feet Regenerative Podiatry · MANHATTAN, NYC
+            Florida Foot Institute, Regenerative Foot and Ankle Medicine · FLORIDA, NYC
           </span>
 
           <h2 className="capitalize-text">
@@ -661,7 +661,7 @@ export default function ToeShorteningSurgeryPage() {
 
           <p>
             If you are interested in reducing pain and embarrassment from a
-            longer toe, then Dr. 2 Feet Regenerative Podiatry is ready to take care of your
+            longer toe, then Florida Foot Institute, Regenerative Foot and Ankle Medicine is ready to take care of your
             orthopedic needs in New York City. To find out more, call or email
             for a private consultation and get started on your new look today.
           </p>
@@ -745,7 +745,7 @@ export default function ToeShorteningSurgeryPage() {
           LOCATIONS
       ===================================================== */}
 
-      <section className="locations-section" id="toe-locations">
+      {/* <section className="locations-section" id="toe-locations">
         <div className="service-container">
           <motion.div
             className="locations-heading"
@@ -756,7 +756,7 @@ export default function ToeShorteningSurgeryPage() {
           >
             <span className="eyebrow">LOCATIONS</span>
 
-            <h2 className="capitalize-text">Visit us in Manhattan.</h2>
+            <h2 className="capitalize-text">Visit us in Florida.</h2>
           </motion.div>
 
           <div className="locations-grid">
@@ -768,9 +768,9 @@ export default function ToeShorteningSurgeryPage() {
               <div className="location-content">
                 <span>DOWNTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Downtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -787,9 +787,9 @@ export default function ToeShorteningSurgeryPage() {
               <div className="location-content">
                 <span>MIDTOWN</span>
 
-                <h3 className="capitalize-text">Dr. 2 Feet Regenerative Podiatry</h3>
+                <h3 className="capitalize-text">Florida Foot Institute, Regenerative Foot and Ankle Medicine</h3>
 
-                <p>Midtown Manhattan, New York, NY</p>
+                <p>Florida, New York, NY</p>
 
                 <a href="#consultation">
                   Get Directions
@@ -799,7 +799,7 @@ export default function ToeShorteningSurgeryPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }
